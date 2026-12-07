@@ -1,15 +1,17 @@
 ---
 title: "Chambitas"
-description: "Co-founded home-services marketplace for Honduras: verified tradespeople, clear prices, arrival codes and card payment charged only when the job is done. Waitlist site live; iOS and Android app built for launch."
-excerpt: "A home-services marketplace for Tegucigalpa and Comayagüela, taken from idea to a built mobile app and a live waitlist site, as co-founder and tech lead."
+description: "Home-services marketplace for Honduras: verified tradespeople, clear prices, arrival codes and card payment charged only when the job is done. Mobile app, admin dashboard and waitlist site, built as CTO."
+excerpt: "A home-services marketplace for Honduras, taken from a friend's concept to a built mobile app, admin dashboard and live waitlist site in four months."
 publishDate: 2026-12-07
 status: "pre-launch"
 featured: true
 draft: false
 
 industry: "Home services / Marketplace"
+company: "Colmena Technology"
 engagementType: "personal"
-myRole: "Co-founder and tech lead: product, engineering and launch of the web and mobile apps"
+timeline: "Jun 2026 – Present"
+myRole: "Product engineer and CTO: refined the concept into the MVP, built the mobile app, admin dashboard and website, and shaped the business model"
 
 stack:
   - "Next.js"
@@ -22,6 +24,7 @@ platforms:
   - "Web"
   - "Mobile (iOS)"
   - "Mobile (Android)"
+  - "Admin dashboard"
 
 links:
   live: "https://chambitashn.com/"
@@ -35,15 +38,26 @@ tags:
 categories:
   - "Case Study"
 
+metrics:
+  - label: "On the waitlist"
+    value: "150"
+  - label: "Idea to live site"
+    value: "4 months"
+  - label: "Website launch"
+    value: "Oct 1, 2026"
+
 journey:
   - stage: "Idea"
-    detail: "Finding a trusted electrician or plumber in Tegucigalpa still means asking for numbers in WhatsApp groups, with no way to know who is coming to your door or what it will cost."
-  - stage: "Product design"
-    detail: "Designed a two-sided marketplace around trust: ID-verified tradespeople, arrival codes, reviews only from real customers, and card payment charged only after the job is done."
+    date: "Jun 2026"
+    detail: "A friend brought me the Chambitas concept. The problem: finding a trusted electrician or plumber in Tegucigalpa still means asking for numbers in WhatsApp groups, with no way to know who is coming to your door or what it will cost."
+  - stage: "From concept to MVP"
+    detail: "Refined the original concept into an MVP for the Honduran market and shaped the business model: a two-sided marketplace designed around trust: ID-verified tradespeople, arrival codes, reviews only from real customers, and card payment charged only after the job is done."
   - stage: "Build"
-    detail: "Built the iOS and Android app with React Native and Expo on a Supabase backend, plus a Next.js marketing and waitlist site."
+    date: "Jul 2026"
+    detail: "Started development of the iOS and Android app with React Native and Expo on a Supabase backend, plus the admin dashboard and a Next.js marketing and waitlist site."
   - stage: "Waitlist launch"
-    detail: "Shipped chambitashn.com to collect customers and tradespeople, and onboard and verify tradespeople before the public launch."
+    date: "Oct 1, 2026"
+    detail: "Launched chambitashn.com to collect customers and tradespeople, and onboard and verify tradespeople before the public launch."
   - stage: "Next"
     detail: "Public launch in Tegucigalpa and Comayagüela on iOS and Android, starting with six trades."
 
@@ -62,7 +76,7 @@ locale: "en"
 
 [**Chambitas**](https://chambitashn.com/) is a home-services marketplace for **Tegucigalpa and Comayagüela, Honduras**. Customers book electricians, plumbers, cleaners, painters, gardeners and tutors from their phone. The tradespeople, called *chamberos*, are ID-verified, set their own prices, and get paid through the app.
 
-I co-founded Chambitas and lead its product and engineering. This case study follows it from the original problem to a built mobile app and a live waitlist site.
+I'm the product engineer behind Chambitas and the CTO of **Colmena Technology**, the Honduran company that owns it. A friend brought me the original concept in June 2026. I refined it into an MVP for the Honduran market, helped shape the business strategy and model, and built the three products: the mobile app, the admin dashboard and the website. The website launched on October 1, 2026, four months after the idea, and has 150 people on the waitlist.
 
 ![Chambitas waitlist site, desktop](/assets/images/projects/chambitas/cover.png)
 
@@ -127,6 +141,6 @@ Tradespeople can sign up from the waitlist site today and get verified before th
 
 ## Where it is now
 
-- **Shipped**: the waitlist site at [chambitashn.com](https://chambitashn.com/), collecting customers and tradespeople.
-- **Built**: the iOS and Android app, ready for the public launch.
+- **Shipped**: the waitlist site at [chambitashn.com](https://chambitashn.com/), live since October 1, 2026, with 150 people on the waitlist.
+- **Built**: the iOS and Android app and the admin dashboard, ready for the public launch.
 - **Launching with**: six trades (electrical, plumbing, cleaning, painting, gardening and tutoring), with carpentry, masonry, refrigeration, locksmithing and pest control planned next.
