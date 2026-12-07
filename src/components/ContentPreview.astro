@@ -16,6 +16,7 @@ const {entry, Content} = Astro.props;
 </div>
 <Header slug={entry.slug} title={entry.data.position ?? entry.data.title} description={entry.data.company ? `at ${entry.data.company}` : (entry.data.myRole ?? entry.data.description ?? "")} showContact={false} tags={entry.data.tags}/>
 <main>
+    <slot/>
     <section class="container">
         <article transition:name={`cont-${entry.slug}`} id="article" role="article" class="prose mx-auto mt-8 max-w-3xl">
             <Content/>
