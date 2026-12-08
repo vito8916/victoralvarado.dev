@@ -84,10 +84,10 @@ journey:
 
 coverImage: "/assets/images/projects/simplypaper/website.webp"
 gallery:
-  - "/assets/images/projects/simplypaper/2015-home.webp"
-  - "/assets/images/projects/simplypaper/2026-home.webp"
-  - "/assets/images/projects/simplypaper/2015-detail.webp"
-  - "/assets/images/projects/simplypaper/2026-fullscreen.webp"
+  - "/assets/images/projects/simplypaper/android-home.webp"
+  - "/assets/images/projects/simplypaper/android-actions.webp"
+  - "/assets/images/projects/simplypaper/ios-home.webp"
+  - "/assets/images/projects/simplypaper/ios-fullscreen.webp"
 ogImage: "/assets/images/projects/simplypaper/website.webp"
 
 locale: "en"
@@ -169,23 +169,36 @@ Simply Paper has always been a visual project, so modernizing the code wasn't en
 
 <div class="article-two-up" role="group" aria-label="Home screen before and after">
 <figure>
-<img src="/assets/images/projects/simplypaper/2015-home.webp" alt="Simply Paper 2015 home screen" loading="lazy" decoding="async" />
-<figcaption>Home, 2015 (Android).</figcaption>
+<img src="/assets/images/projects/simplypaper/2015-home.webp" alt="Simply Paper 2015 home screen on Android" loading="lazy" decoding="async" />
+<figcaption>Home, 2015.</figcaption>
 </figure>
 <figure>
-<img src="/assets/images/projects/simplypaper/2026-home.webp" alt="Simply Paper 2026 home screen on iPhone with collection filters and a wallpaper grid" loading="lazy" decoding="async" />
-<figcaption>Home, 2026 (iPhone).</figcaption>
+<img src="/assets/images/projects/simplypaper/android-home.webp" alt="Simply Paper 2026 home screen on Android with category chips and a rounded wallpaper grid" loading="lazy" decoding="async" />
+<figcaption>Home, 2026: category chips and a rounded grid.</figcaption>
 </figure>
 </div>
 
-<div class="article-two-up" role="group" aria-label="Full-screen view before and after">
+<div class="article-two-up" role="group" aria-label="Wallpaper actions before and after">
 <figure>
 <img src="/assets/images/projects/simplypaper/2015-detail.webp" alt="Simply Paper 2015 full-screen wallpaper with a floating menu button" loading="lazy" decoding="async" />
-<figcaption>Full screen, 2015 (Android).</figcaption>
+<figcaption>Full screen, 2015: a floating menu button.</figcaption>
 </figure>
 <figure>
-<img src="/assets/images/projects/simplypaper/2026-fullscreen.webp" alt="Simply Paper 2026 full-screen wallpaper on iPhone with Liquid Glass controls" loading="lazy" decoding="async" />
-<figcaption>Full screen, 2026 (iPhone), with Liquid Glass controls.</figcaption>
+<img src="/assets/images/projects/simplypaper/android-actions.webp" alt="Simply Paper 2026 full-screen wallpaper on Android with Set wallpaper, Download and Share actions" loading="lazy" decoding="async" />
+<figcaption>Full screen, 2026: the same actions in a Material 3 Expressive menu.</figcaption>
+</figure>
+</div>
+
+The rebuild also added screens the original never had: browsable collections, and settings for theme and grid size.
+
+<div class="article-two-up" role="group" aria-label="New Android screens">
+<figure>
+<img src="/assets/images/projects/simplypaper/android-collections.webp" alt="Simply Paper 2026 Collections screen on Android with Animals and Flags collections" loading="lazy" decoding="async" />
+<figcaption>Collections, new in 2026.</figcaption>
+</figure>
+<figure>
+<img src="/assets/images/projects/simplypaper/android-settings.webp" alt="Simply Paper 2026 Settings screen on Android with theme and grid column options" loading="lazy" decoding="async" />
+<figcaption>Settings: light or dark theme, and 2 or more grid columns.</figcaption>
 </figure>
 </div>
 
@@ -193,11 +206,31 @@ Simply Paper has always been a visual project, so modernizing the code wasn't en
 
 I never built an iOS version in 2015. At first I didn't own a MacBook, and later I told myself it wasn't worth the effort. With the Android rebuild done and AI tools that let me move much faster, I finally built a native **SwiftUI** version. It's my first app on the App Store, eleven years after the Android original.
 
+<div class="article-two-up" role="group" aria-label="iPhone home and full-screen view">
+<figure>
+<img src="/assets/images/projects/simplypaper/ios-home.webp" alt="Simply Paper iPhone home screen with collection filters and a Liquid Glass tab bar" loading="lazy" decoding="async" />
+<figcaption>Home on iPhone, with a Liquid Glass tab bar.</figcaption>
+</figure>
+<figure>
+<img src="/assets/images/projects/simplypaper/ios-fullscreen.webp" alt="Simply Paper iPhone full-screen wallpaper with Liquid Glass share, favorite, download and info buttons" loading="lazy" decoding="async" />
+<figcaption>Full screen: share, favorite, download and info.</figcaption>
+</figure>
+</div>
+
 The hardest problem was an iOS limitation: **apps can't change your wallpaper on iPhone**. On Android, Simply Paper sets it directly. On iPhone, the app saves the full-quality image to Photos, asking only for add-only access so it never sees your library, and then shows the quick steps to apply it from Settings.
 
-The new version also adds collections and favorites, with no account, no ads and no tracking. Favorites stay on your device.
+Like the Android rebuild, it has collections. It also adds favorites, with no account, no ads and no tracking. Favorites stay on your device.
 
-![Collections in Simply Paper 2026](/assets/images/projects/simplypaper/2026-collections.webp)
+<div class="article-two-up" role="group" aria-label="iPhone app screens">
+<figure>
+<img src="/assets/images/projects/simplypaper/ios-collections.webp" alt="Simply Paper iPhone Collections screen with Holidays, Animals, Flags and Floral" loading="lazy" decoding="async" />
+<figcaption>Collections on iPhone.</figcaption>
+</figure>
+<figure>
+<img src="/assets/images/projects/simplypaper/ios-favorites.webp" alt="Simply Paper iPhone Favorites screen with four saved wallpapers" loading="lazy" decoding="async" />
+<figcaption>Favorites, stored only on the device.</figcaption>
+</figure>
+</div>
 
 ## Results
 
