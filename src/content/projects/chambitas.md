@@ -23,6 +23,7 @@ stack:
   - "Expo"
   - "Next.js"
   - "TypeScript"
+  - "shadcn/ui"
   - "Supabase"
   - "PostgreSQL"
   - "Edge Functions"
@@ -188,13 +189,13 @@ Payments run through **ROKI Connect**. The amount is **authorized when the job i
 
 The hardest challenge wasn't technical. It was logistics: setting fair rules for bookings, cancellations and no-shows, and matching the schedules of tradespeople and customers.
 
-- **Standard bookings** are made at least 24 hours ahead and can be cancelled for free up to 24 hours before the job.
-- **Bookings inside a 12-hour window** can't be cancelled, and the app tells the customer before they book.
+- **Booked 24 hours or more ahead**: free cancellation up to 24 hours before the job. Cancelling with less than 24 hours' notice has a cancellation fee.
+- **Booked 12 to 24 hours ahead**: the booking can't be cancelled, and the app tells the customer before they book.
 - **Immediate availability** ("Ya mismo") is a separate scheduling mode for trades like plumbing and electrical, so customers can book emergency jobs.
 
 ## The admin dashboard
 
-The admin dashboard runs the whole marketplace: the service catalog, users and their DNI and document reviews, bookings and orders, refunds and disputes, payouts, reviews, analytics, the app's home banners and the cities where Chambitas operates.
+The admin dashboard, built with Next.js and shadcn/ui, runs the whole marketplace: the service catalog, users and their DNI and document reviews, bookings and orders, refunds and disputes, payouts, reviews, analytics, the app's home banners and the cities where Chambitas operates.
 
 Each service has its own set of questions and search aliases, so customers find the right service with the words they actually use. The catalog has 35 services, 139 questions and 220 aliases.
 
@@ -208,7 +209,7 @@ Each service has its own set of questions and search aliases, so customers find 
 |-------|---------|
 | Mobile app (iOS & Android) | **React Native** with **Expo** |
 | Website | **Next.js**, **TypeScript** |
-| Admin dashboard | Catalog, users, orders, disputes, payouts and analytics |
+| Admin dashboard | **Next.js**, **shadcn/ui** |
 | Backend | **Supabase**: Postgres, Auth, Row Level Security, Edge Functions, database triggers, Realtime for chat, Storage for documents |
 | Payments | **ROKI Connect**: authorize on booking, capture on completion |
 
