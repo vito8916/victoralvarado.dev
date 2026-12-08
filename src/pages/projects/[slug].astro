@@ -2,6 +2,7 @@
 import { getCollection, type CollectionEntry } from "astro:content";
 import Layout from "../../layouts/Layout.astro";
 import ContentPreview from "../../components/ContentPreview.astro";
+import ProjectSummary from "../../components/ProjectSummary.astro";
 
 interface Props {
     project: CollectionEntry<"projects">;
@@ -21,5 +22,7 @@ const { Content } = await project.render();
 ---
 
 <Layout title={`${project.data.title} | Victor Alvarado`} description={project.data.description}>
-    <ContentPreview entry={project} Content={Content} />
+    <ContentPreview entry={project} Content={Content}>
+        <ProjectSummary data={project.data} />
+    </ContentPreview>
 </Layout>

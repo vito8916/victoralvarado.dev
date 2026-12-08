@@ -15,6 +15,12 @@ const metricSchema = z.object({
     url: z.string().url(),
   });
   
+  const journeyStepSchema = z.object({
+    stage: z.string().min(1), // e.g. "Idea", "Build", "Launch"
+    date: z.string().optional(), // free text, e.g. "Mar 2025"
+    detail: z.string().min(1),
+  });
+
   const projectCaseStudyCollection = defineCollection({
     type: "content",
     schema: z.object({
@@ -27,7 +33,7 @@ const metricSchema = z.object({
       // Dates and visibility
       publishDate: z.coerce.date(),
       updatedDate: z.coerce.date().optional(),
-      status: z.enum(["live", "beta", "in-progress", "archived"]),
+      status: z.enum(["live", "beta", "pre-launch", "in-progress", "archived"]),
       featured: z.boolean().default(false),
       draft: z.boolean().default(false),
   
@@ -65,6 +71,9 @@ const metricSchema = z.object({
       // Impact
       metrics: z.array(metricSchema).default([]),
       outcomesSummary: z.array(z.string()).default([]),
+
+      // Idea → shipped story, rendered as a timeline on the detail page
+      journey: z.array(journeyStepSchema).default([]),
   
       // Media / SEO
       coverImage: z.string().optional(), // local path in /public
