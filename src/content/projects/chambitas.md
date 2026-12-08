@@ -11,7 +11,10 @@ company: "Colmena Technology"
 industry: "Home services / Marketplace"
 engagementType: "personal"
 timeline: "Jun 2026 – Present"
-myRole: "Product engineer and CTO: refined the concept into the MVP, built the mobile app, admin dashboard and website, and shaped the business model"
+myRole: "Product engineer and CTO"
+responsibilities:
+  - "Turned the original concept into the MVP and reworked the business model."
+  - "Built the iOS and Android app, the admin dashboard and the website."
 team:
   - "Victor Alvarado: product engineer and CTO"
   - "Eduardo: business administration, original concept"
