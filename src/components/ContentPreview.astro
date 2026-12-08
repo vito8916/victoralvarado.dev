@@ -57,7 +57,37 @@ const {entry, Content} = Astro.props;
         opacity: 0.85;
     }
 
+    article table {
+        width: 100%;
+        border-collapse: collapse;
+        margin: 1.5rem 0;
+        font-size: 0.875rem;
+    }
+
+    article th,
+    article td {
+        text-align: left;
+        vertical-align: top;
+        padding: 0.75rem;
+        border: 1px solid color-mix(in oklab, var(--color-text) 30%, transparent);
+    }
+
+    article th {
+        color: var(--color-titles);
+        background-color: color-mix(in oklab, var(--color-text) 10%, transparent);
+    }
+
+    article td:first-child {
+        width: 35%;
+        color: var(--color-titles);
+    }
+
     @media (max-width: 640px) {
+        article th,
+        article td {
+            padding: 0.5rem;
+        }
+
         article .article-two-up {
             grid-template-columns: 1fr;
         }
