@@ -1,19 +1,12 @@
 ---
 import type { CollectionEntry } from "astro:content";
+import { statusLabels } from "../utils/projects";
 
 interface Props {
     data: CollectionEntry<"projects">["data"];
 }
 
 const { data } = Astro.props;
-
-const statusLabels: Record<typeof data.status, string> = {
-    live: "Live",
-    beta: "Beta",
-    "pre-launch": "Pre-launch",
-    "in-progress": "In progress",
-    archived: "Archived",
-};
 
 // The header already shows the company, or the role when there is no company
 const facts = [
@@ -36,6 +29,8 @@ const links = [...primaryLinks, ...data.additionalLinks.map((l) => [l.label, l.u
         <span class={`status-dot status-${data.status}`}></span>
         <span>{statusLabels[data.status]}{data.industry && ` · ${data.industry}`}</span>
     </p>
+
+    {data.outcome && <p class="outcome"><strong>Result:</strong> {data.outcome}</p>}
 
     <dl class="facts">
         {facts.map(([label, value]) => (
@@ -125,6 +120,13 @@ const links = [...primaryLinks, ...data.additionalLinks.map((l) => [l.label, l.u
     .status-pre-launch,
     .status-in-progress {
         background-color: #f59e0b;
+    }
+
+    .outcome {
+        margin: 0 0 var(--spacing);
+        padding: var(--spacing-s);
+        border-left: 3px solid var(--color-primary);
+        color: var(--color-titles);
     }
 
     .facts {

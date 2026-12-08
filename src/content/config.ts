@@ -35,6 +35,7 @@ const metricSchema = z.object({
       updatedDate: z.coerce.date().optional(),
       status: z.enum(["live", "beta", "pre-launch", "in-progress", "archived"]),
       featured: z.boolean().default(false),
+      featuredOrder: z.number().optional(), // position on the homepage, lowest first
       draft: z.boolean().default(false),
   
       // Positioning
@@ -71,6 +72,7 @@ const metricSchema = z.object({
   
       // Impact
       metrics: z.array(metricSchema).default([]),
+      outcome: z.string().max(140).optional(), // one-line result for cards and the summary
       outcomesSummary: z.array(z.string()).default([]),
 
       // Idea → shipped story, rendered as a timeline on the detail page

@@ -2,10 +2,12 @@
 title: "BPFairValue"
 description: "Web platform for options traders—proprietary fair value pricing, premarket levels of interest (LOI), a fair-value screener, market insights, and subscription onboarding for a beta launch."
 excerpt: "BPFairValue turns fair value signals into a product: marketing site, authenticated tool surfaces, and pricing tuned for an active-trader audience."
+outcome: "2,000+ paying subscribers, with about 60% of landing-page visitors starting signup."
 publishDate: 2026-04-19
 updatedDate: 2026-04-19
 status: "live"
 featured: true
+featuredOrder: 3
 draft: false
 
 client: "BPFairValue"
@@ -13,7 +15,10 @@ company: "BPFairValue"
 industry: "Fintech / Options trading"
 engagementType: "contract"
 timeline: "2024 – Present"
-myRole: "Full-stack engineer (web app, product UI, integrations, and go-to-market pages)"
+myRole: "Full-stack engineer"
+responsibilities:
+  - "Built the web app, product UI and integrations."
+  - "Built the marketing and go-to-market pages."
 team:
   - "Client: trading methodology, product direction, and compliance-facing copy"
   - "Engineering: frontend, application architecture, and subscription flows"

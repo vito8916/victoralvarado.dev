@@ -2,18 +2,21 @@
 title: "RulesForAI"
 description: "A platform that helps developers generate structured rules and skills for AI coding agents from natural-language project context."
 excerpt: "How I built RulesForAI to standardize AI-assisted coding workflows and improve output consistency."
+outcome: "Solo-shipped SaaS: 18 of 20 signups converted to paid."
 publishDate: 2026-02-11
 updatedDate: 2026-04-19
 status: "live"
-featured: true
+featured: false
 draft: false
 
 client: ""
-company: "Independent Product"
+company: "Personal"
 industry: "Developer Tools / AI"
 engagementType: "personal"
 timeline: "Feb 2025 – Present (indie, currently idle)"
-myRole: "Founder & Senior Product Engineer"
+myRole: "Founder and product engineer"
+responsibilities:
+  - "Designed, built and launched the product solo, from UX to go-to-market."
 team:
   - "Solo — product, UX, engineering, and go-to-market"
 

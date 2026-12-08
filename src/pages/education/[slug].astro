@@ -26,5 +26,5 @@ const allPosts = await getCollection("education");
 ---
 
 <Layout title={`Victor Alvarado | ${education.data.position}`}>
-    <ContentPreview entry={education} Content={Content}/>
+    <ContentPreview entry={education} Content={Content} backHref="/education/" backLabel="All education"/>
 </Layout>

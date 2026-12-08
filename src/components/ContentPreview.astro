@@ -1,20 +1,20 @@
 ---
 import Header from "./Header.astro";
 
-const {entry, Content} = Astro.props;
+const {entry, Content, backHref, backLabel = "Go back"} = Astro.props;
 ---
 <div class="container">
     <div class="breadcrumbs-section">
-        <a class="" onclick="history.back()">
+        <a href={backHref} onclick={backHref ? undefined : "history.back()"}>
             <svg xmlns="http://www.w3.org/2000/svg"
             ><path
                     d="M13.293 6.293 7.586 12l5.707 5.707 1.414-1.414L10.414 12l4.293-4.293z"
             ></path>
-            </svg><span>Go back</span>
+            </svg><span>{backLabel}</span>
         </a>
     </div>
 </div>
-<Header slug={entry.slug} title={entry.data.position ?? entry.data.title} description={entry.data.company ? `at ${entry.data.company}` : (entry.data.myRole ?? entry.data.description ?? "")} showContact={false} tags={entry.data.tags}/>
+<Header slug={entry.slug} title={entry.data.position ?? entry.data.title} description={entry.data.company && entry.data.company !== "Personal" ? `at ${entry.data.company}` : (entry.data.myRole ?? entry.data.description ?? "")} showContact={false} tags={entry.data.tags}/>
 <main>
     <slot/>
     <section class="container">

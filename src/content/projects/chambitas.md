@@ -2,9 +2,11 @@
 title: "Chambitas"
 description: "Home-services marketplace for Honduras: verified tradespeople, clear prices, arrival codes and card payment captured only when the job is done. Mobile app, admin dashboard and website, built as CTO."
 excerpt: "A home-services marketplace for Honduras, taken from a friend's concept to a mobile app in store review, an admin dashboard and a live waitlist site in four months."
+outcome: "Concept to a live waitlist site in four months. 150 people signed up, and the iOS and Android apps are in store review."
 publishDate: 2026-12-07
 status: "pre-launch"
 featured: true
+featuredOrder: 1
 draft: false
 
 company: "Colmena Technology"

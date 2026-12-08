@@ -2,10 +2,11 @@
 title: "Speed Air Conditioning"
 description: "Next.js marketing site for a South Florida HVAC company—multi-audience pages, service-area coverage, Sanity CMS with embedded Studio, React Hook Form lead capture, and React Email templates."
 excerpt: "A branded marketing and lead-generation site: App Router Next.js, Tailwind and shadcn/ui, Motion, and a Sanity content model editors can grow into."
+outcome: "Lighthouse 100 for performance, best practices and SEO, with three audience journeys in one site."
 publishDate: 2026-04-18
 updatedDate: 2026-04-18
 status: "live"
-featured: true
+featured: false
 draft: false
 
 client: "Speed Air Conditioning"
@@ -13,7 +14,10 @@ company: "NSPROS"
 industry: "HVAC / Home services"
 engagementType: "contract"
 timeline: "2025 – 2026"
-myRole: "Full-stack engineer (Next.js app, Sanity schemas, forms, email templates)"
+myRole: "Full-stack engineer"
+responsibilities:
+  - "Built the Next.js app and Sanity schemas."
+  - "Built the lead forms and React Email templates."
 team:
   - "Client: services, service areas, and marketing priorities"
   - "Engineering: frontend, CMS integration, and content model"

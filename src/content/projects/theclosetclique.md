@@ -2,10 +2,12 @@
 title: "The Closet Clique"
 description: "Student fashion marketplace for renting and reselling clothes in verified school networks. I designed and built the website, own the admin dashboard and its analytics, and built screens for the iOS app."
 excerpt: "A student fashion marketplace taken from a client brief to an iOS app with 2,672 users in six months. I owned the website and the admin dashboard, and built app screens."
+outcome: "Brief to iOS launch in six months. 2,672 users, plus 316 students on the waitlist."
 publishDate: 2026-04-18
 updatedDate: 2026-12-08
 status: "live"
 featured: true
+featuredOrder: 2
 draft: false
 
 client: "The Closet Clique (DBA of The Clique Collective LLC)"

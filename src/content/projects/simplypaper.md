@@ -2,10 +2,12 @@
 title: "Simply Paper"
 description: "My first app: an Android wallpaper app I designed and shipped as a student in 2015. In 2026 I rebuilt it from scratch in Kotlin and Jetpack Compose and shipped a native SwiftUI version for iPhone."
 excerpt: "The Android app that started my career in 2015, rebuilt from scratch in 2026 with Kotlin and Compose, and now on iPhone too, with SwiftUI."
+outcome: "30k+ downloads since 2015. Rebuilt in 2026 and shipped on iPhone for the first time."
 publishDate: 2015-03-01
 updatedDate: 2026-12-08
 status: "live"
-featured: false
+featured: true
+featuredOrder: 4
 draft: false
 
 company: "Personal"

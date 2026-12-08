@@ -2,10 +2,11 @@
 title: "GloveSafe"
 description: "Headless Shopify storefront for baseball and softball glove accessories: a custom bundle builder (core strap + patches), team-order leads, and performance-focused commerce UX."
 excerpt: "How I shipped a Next.js storefront on Shopify for GloveSafe—bundles without fake SKUs, real inventory per patch, and checkout kept on Shopify for trust and compliance."
+outcome: "500+ orders shipped since the March 2026 launch, across a 3,000-SKU catalog."
 publishDate: 2026-04-18
 updatedDate: 2026-04-18
 status: "live"
-featured: true
+featured: false
 draft: false
 
 client: "GloveSafe USA Corp"
@@ -13,7 +14,10 @@ company: "NSPROS"
 industry: "E-commerce / Sporting goods"
 engagementType: "contract"
 timeline: "2025 – 2026"
-myRole: "Full-stack engineer (Next.js storefront, Shopify integration, bundle UX)"
+myRole: "Full-stack engineer"
+responsibilities:
+  - "Built the Next.js storefront and its Shopify integration."
+  - "Designed and built the bundle builder UX."
 team:
   - "Client: product, catalog, and operations"
   - "Engineering: architecture and implementation"
