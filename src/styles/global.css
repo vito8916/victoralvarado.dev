@@ -3,7 +3,7 @@
     --color-highlight: #1a1a1a;
     --color-text: #333333;
     --color-titles: #1a1a1a;
-    --color-primary: #00ffff;
+    --color-primary: #007a80; /* darker teal keeps text readable on the light background */
 
     --font-sans: "Roboto Mono", monospace;
     --font-serif: "Roboto Mono", monospace;
