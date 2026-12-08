@@ -13,7 +13,11 @@ company: "NSPROS"
 industry: "Fashion / Marketplace / Education"
 engagementType: "full-time"
 timeline: "May 2025 – Present"
-myRole: "Senior Software Engineer: website design and build, admin dashboard architecture and analytics, iOS app screens"
+myRole: "Senior Software Engineer"
+responsibilities:
+  - "Designed and built the website, from Figma to launch."
+  - "Set up the admin dashboard's architecture, then took it over and built its analytics."
+  - "Built screens for the iOS app, in a team led by Christian."
 team:
   - "Mia: product owner (client)"
   - "Christian: lead developer, mobile app architecture"

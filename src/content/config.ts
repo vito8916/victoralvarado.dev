@@ -45,7 +45,8 @@ const metricSchema = z.object({
         .enum(["full-time", "contract", "freelance", "personal"])
         .default("personal"),
       timeline: z.string().optional(), // e.g. "Jan 2025 – Present"
-      myRole: z.string().min(1),
+      myRole: z.string().min(1), // short job title, e.g. "Senior Software Engineer"
+      responsibilities: z.array(z.string()).default([]), // shown as "What I did"
       team: z.array(z.string()).default([]),
   
       // Tech and platforms
