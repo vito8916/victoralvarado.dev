@@ -2,9 +2,11 @@
 title: "Chambitas"
 description: "Home-services marketplace for Honduras: verified tradespeople, clear prices, arrival codes and card payment captured only when the job is done. Mobile app, admin dashboard and website, built as CTO."
 excerpt: "A home-services marketplace for Honduras, taken from a friend's concept to a mobile app in store review, an admin dashboard and a live waitlist site in four months."
+outcome: "Concept to a live waitlist site in four months. 150 people signed up, and the iOS and Android apps are in store review."
 publishDate: 2026-12-07
 status: "pre-launch"
 featured: true
+featuredOrder: 1
 draft: false
 
 company: "Colmena Technology"
@@ -79,13 +81,13 @@ journey:
     date: "Dec 2026"
     detail: "The app is in App Store and Google Play review, ready for the public launch in Tegucigalpa and Comayagüela."
 
-coverImage: "/assets/images/projects/chambitas/cover.png"
+coverImage: "../../assets/images/projects/chambitas/cover.png"
 gallery:
-  - "/assets/images/projects/chambitas/app-client-home.webp"
-  - "/assets/images/projects/chambitas/app-job-tracking.webp"
-  - "/assets/images/projects/chambitas/app-track-record.webp"
-  - "/assets/images/projects/chambitas/admin-dashboard.webp"
-ogImage: "/assets/images/projects/chambitas/cover.png"
+  - "../../assets/images/projects/chambitas/app-client-home.webp"
+  - "../../assets/images/projects/chambitas/app-job-tracking.webp"
+  - "../../assets/images/projects/chambitas/app-track-record.webp"
+  - "../../assets/images/projects/chambitas/admin-dashboard.webp"
+ogImage: "../../assets/images/projects/chambitas/cover.png"
 
 locale: "en"
 ---
@@ -98,7 +100,7 @@ I'm the product engineer behind Chambitas and the CTO of **Colmena Technology**,
 
 The website launched on October 1, 2026, four months after the idea, and has 150 people on the waitlist. The iOS and Android apps are in store review.
 
-![Chambitas website, desktop](/assets/images/projects/chambitas/cover.png)
+![Chambitas website, desktop](../../assets/images/projects/chambitas/cover.png)
 
 ## The problem
 
@@ -112,7 +114,7 @@ In Honduras, hiring someone to fix something at home usually starts in a WhatsAp
 
 Eduardo's concept came with a full set of mockups. It was a strong starting point, and I used it to decide what the first version needed, what to change, and what could wait.
 
-![Eduardo's original concept mockups: sign-up, role selection and home screens](/assets/images/projects/chambitas/concept-mockups.webp)
+![Eduardo's original concept mockups: sign-up, role selection and home screens](../../assets/images/projects/chambitas/concept-mockups.webp)
 
 ### A fairer business model
 
@@ -147,11 +149,15 @@ Customers can hire in two ways: pick a tradesperson directly, or post a job and 
 
 <div class="article-two-up" role="group" aria-label="Customer screens">
 <figure>
-<img src="/assets/images/projects/chambitas/app-client-home.webp" alt="Customer home screen with categories and services nearby" loading="lazy" decoding="async" />
+
+![Customer home screen with categories and services nearby](../../assets/images/projects/chambitas/app-client-home.webp)
+
 <figcaption>Customer home: categories, services nearby and featured tradespeople.</figcaption>
 </figure>
 <figure>
-<img src="/assets/images/projects/chambitas/app-service-detail.webp" alt="Service detail with price, duration, tradesperson and availability" loading="lazy" decoding="async" />
+
+![Service detail with price, duration, tradesperson and availability](../../assets/images/projects/chambitas/app-service-detail.webp)
+
 <figcaption>Service detail: fixed price, duration, what's included and real availability.</figcaption>
 </figure>
 </div>
@@ -160,11 +166,15 @@ Each job has a live timeline, from request to arrival code to completion, with a
 
 <div class="article-two-up" role="group" aria-label="Job and tradesperson screens">
 <figure>
-<img src="/assets/images/projects/chambitas/app-job-tracking.webp" alt="Job timeline from request to completion" loading="lazy" decoding="async" />
+
+![Job timeline from request to completion](../../assets/images/projects/chambitas/app-job-tracking.webp)
+
 <figcaption>Job tracking: every step is timestamped.</figcaption>
 </figure>
 <figure>
-<img src="/assets/images/projects/chambitas/app-my-services.webp" alt="Tradesperson's list of services with prices and durations" loading="lazy" decoding="async" />
+
+![Tradesperson's list of services with prices and durations](../../assets/images/projects/chambitas/app-my-services.webp)
+
 <figcaption>Tradespeople set their own services, prices and durations.</figcaption>
 </figure>
 </div>
@@ -173,11 +183,15 @@ Tradespeople get their own home screen with requests to answer, upcoming jobs an
 
 <div class="article-two-up" role="group" aria-label="Tradesperson screens">
 <figure>
-<img src="/assets/images/projects/chambitas/app-chambero-home.webp" alt="Tradesperson home with requests, earnings and upcoming jobs" loading="lazy" decoding="async" />
+
+![Tradesperson home with requests, earnings and upcoming jobs](../../assets/images/projects/chambitas/app-chambero-home.webp)
+
 <figcaption>Tradesperson home: requests, earnings and next jobs.</figcaption>
 </figure>
 <figure>
-<img src="/assets/images/projects/chambitas/app-track-record.webp" alt="Track record screen with income, jobs per month and levels" loading="lazy" decoding="async" />
+
+![Track record screen with income, jobs per month and levels](../../assets/images/projects/chambitas/app-track-record.webp)
+
 <figcaption>Track record: the verifiable work history they never had.</figcaption>
 </figure>
 </div>
@@ -186,7 +200,7 @@ Tradespeople get their own home screen with requests to answer, upcoming jobs an
 
 Payments run through **ROKI Connect**. The amount is **authorized when the job is booked** and **captured when the job is marked as completed**, so customers never pay for work that didn't happen. If something goes wrong, the customer reports it from the app and the case is reviewed before the charge is captured. Tradespeople receive payouts to a local bank account.
 
-![Protected payment flow and arrival code](/assets/images/projects/chambitas/pago.png)
+![Protected payment flow and arrival code](../../assets/images/projects/chambitas/pago.png)
 
 ## The hardest problem: scheduling
 
@@ -202,9 +216,9 @@ The admin dashboard, built with Next.js and shadcn/ui, runs the whole marketplac
 
 Each service has its own set of questions and search aliases, so customers find the right service with the words they actually use. The catalog has 35 services, 139 questions and 220 aliases.
 
-![Admin dashboard overview](/assets/images/projects/chambitas/admin-dashboard.webp)
+![Admin dashboard overview](../../assets/images/projects/chambitas/admin-dashboard.webp)
 
-![Admin service catalog](/assets/images/projects/chambitas/admin-services.webp)
+![Admin service catalog](../../assets/images/projects/chambitas/admin-services.webp)
 
 ## Tech stack
 

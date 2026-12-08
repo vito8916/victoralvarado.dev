@@ -2,6 +2,7 @@
 title: "React Simple Typewriter"
 description: "A lightweight React package for typewriter text effects — zero runtime dependencies, full TypeScript types, SSR-safe for Next.js, and ~4.4KB minified."
 excerpt: "Open-source npm package for typewriter animations in React and Next.js — zero deps, full TypeScript, SSR-safe."
+outcome: "Open-source npm package: about 4.4KB, zero runtime dependencies, SSR-safe."
 publishDate: 2025-01-29
 updatedDate: 2025-01-29
 status: "live"
@@ -59,9 +60,7 @@ outcomesSummary:
   - "Kept the package at ~4.4KB minified with zero runtime dependencies — safe to drop into any React project without bloat."
   - "Maintained a focused API (strings, speed, deleteSpeed, pause, loop) that covers the common cases without feature sprawl."
 
-coverImage: ""
 gallery: []
-ogImage: ""
 canonical: "https://www.npmjs.com/package/react-simple-typewriter-vb"
 
 confidentiality: ""

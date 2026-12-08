@@ -5,13 +5,19 @@ export type Site = {
     title: string;
     ogImage: string;
     lightAndDarkMode: boolean;
+    email: string;
+    bookingUrl: string;
+    linkedinUrl: string;
 };
 
 export const SITE: Site = {
     website: "https://victoralvarado.dev/",
     author: "Victor Alvarado",
-    desc: "An autobiographical blog about my life and my journey as a software engineer.",
+    desc: "Victor Alvarado, senior product engineer. Case studies of web and mobile products taken from idea to shipped.",
     title: "Victor Alvarado",
-    ogImage: "setup.jpeg",
+    ogImage: "/assets/images/setup.jpeg",
     lightAndDarkMode: true,
+    email: "victoralvarado.dev@gmail.com",
+    bookingUrl: "https://cal.com/victor-alvarado-8fq1zq/30min",
+    linkedinUrl: "https://www.linkedin.com/in/victor-alvaradohn",
 };

@@ -2,18 +2,21 @@
 title: "RulesForAI"
 description: "A platform that helps developers generate structured rules and skills for AI coding agents from natural-language project context."
 excerpt: "How I built RulesForAI to standardize AI-assisted coding workflows and improve output consistency."
+outcome: "Solo-shipped SaaS: 18 of 20 signups converted to paid."
 publishDate: 2026-02-11
 updatedDate: 2026-04-19
 status: "live"
-featured: true
+featured: false
 draft: false
 
 client: ""
-company: "Independent Product"
+company: "Personal"
 industry: "Developer Tools / AI"
 engagementType: "personal"
 timeline: "Feb 2025 – Present (indie, currently idle)"
-myRole: "Founder & Senior Product Engineer"
+myRole: "Founder and product engineer"
+responsibilities:
+  - "Designed, built and launched the product solo, from UX to go-to-market."
 team:
   - "Solo — product, UX, engineering, and go-to-market"
 
@@ -63,13 +66,13 @@ outcomesSummary:
   - "Generated 100+ structured rule sets for AI coding agents, proving the guided generation flow worked end-to-end."
   - "Currently idle: honest takeaway on solo indie product distribution, not the engineering."
 
-coverImage: "/assets/images/projects/rulesforai/cover.png"
+coverImage: "../../assets/images/projects/rulesforai/cover.png"
 gallery:
-  - "/assets/images/projects/rulesforai/dashboard-1.png"
-  - "/assets/images/projects/rulesforai/dashboard-project-detail.png"
-  - "/assets/images/projects/rulesforai/dashboard-new-project.png"
-  - "/assets/images/projects/rulesforai/dashboard-subscription-details.png"
-ogImage: "/assets/images/projects/rulesforai/cover.png"
+  - "../../assets/images/projects/rulesforai/dashboard-1.png"
+  - "../../assets/images/projects/rulesforai/dashboard-project-detail.png"
+  - "../../assets/images/projects/rulesforai/dashboard-new-project.png"
+  - "../../assets/images/projects/rulesforai/dashboard-subscription-details.png"
+ogImage: "../../assets/images/projects/rulesforai/cover.png"
 canonical: "https://www.rulesforai.app/"
 
 confidentiality: "Some implementation details are intentionally summarized."
@@ -88,7 +91,7 @@ The core value is consistency: instead of relying on ad-hoc prompts, users gener
 
 I owned the full lifecycle: product direction, UX, architecture, full-stack implementation, and ongoing iteration.
 
-![RulesForAI — product interface](/assets/images/projects/rulesforai/cover.png)
+![RulesForAI — product interface](../../assets/images/projects/rulesforai/cover.png)
 
 <a href="https://www.rulesforai.app/" target="_blank" rel="noopener noreferrer">View live →</a>
 
@@ -134,19 +137,27 @@ The **cover image** in the overview is one view of the product; below are **four
 
 <div class="article-two-up" role="group" aria-label="RulesForAI dashboard screenshots 1 and 2">
 <figure>
-<img src="/assets/images/projects/rulesforai/dashboard-1.png" alt="RulesForAI dashboard — additional view 1" loading="lazy" decoding="async" />
+
+![RulesForAI dashboard — additional view 1](../../assets/images/projects/rulesforai/dashboard-1.png)
+
 </figure>
 <figure>
-<img src="/assets/images/projects/rulesforai/dashboard-new-project.png" alt="RulesForAI dashboard — additional view 2" loading="lazy" decoding="async" />
+
+![RulesForAI dashboard — additional view 2](../../assets/images/projects/rulesforai/dashboard-new-project.png)
+
 </figure>
 </div>
 
 <div class="article-two-up" role="group" aria-label="RulesForAI dashboard screenshots 3 and 4">
 <figure>
-<img src="/assets/images/projects/rulesforai/dashboard-project-detail.png" alt="RulesForAI dashboard — additional view 3" loading="lazy" decoding="async" />
+
+![RulesForAI dashboard — additional view 3](../../assets/images/projects/rulesforai/dashboard-project-detail.png)
+
 </figure>
 <figure>
-<img src="/assets/images/projects/rulesforai/dashboard-subscription-details.png" alt="RulesForAI dashboard — additional view 4" loading="lazy" decoding="async" />
+
+![RulesForAI dashboard — additional view 4](../../assets/images/projects/rulesforai/dashboard-subscription-details.png)
+
 </figure>
 </div>
 

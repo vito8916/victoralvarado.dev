@@ -2,10 +2,12 @@
 title: "The Closet Clique"
 description: "Student fashion marketplace for renting and reselling clothes in verified school networks. I designed and built the website, own the admin dashboard and its analytics, and built screens for the iOS app."
 excerpt: "A student fashion marketplace taken from a client brief to an iOS app with 2,672 users in six months. I owned the website and the admin dashboard, and built app screens."
+outcome: "Brief to iOS launch in six months. 2,672 users, plus 316 students on the waitlist."
 publishDate: 2026-04-18
 updatedDate: 2026-12-08
 status: "live"
 featured: true
+featuredOrder: 2
 draft: false
 
 client: "The Closet Clique (DBA of The Clique Collective LLC)"
@@ -88,13 +90,13 @@ journey:
     date: "Ongoing"
     detail: "Took over the whole admin dashboard when Ricardo moved to another project, and added the analytics modules Mia uses to make decisions. I still maintain it."
 
-coverImage: "/assets/images/projects/theclosetclique/website.webp"
+coverImage: "../../assets/images/projects/theclosetclique/website.webp"
 gallery:
-  - "/assets/images/projects/theclosetclique/admin-dashboard.webp"
-  - "/assets/images/projects/theclosetclique/admin-declines.webp"
-  - "/assets/images/projects/theclosetclique/app-home-clique.webp"
-  - "/assets/images/projects/theclosetclique/app-shop.webp"
-ogImage: "/assets/images/projects/theclosetclique/website.webp"
+  - "../../assets/images/projects/theclosetclique/admin-dashboard.webp"
+  - "../../assets/images/projects/theclosetclique/admin-declines.webp"
+  - "../../assets/images/projects/theclosetclique/app-home-clique.webp"
+  - "../../assets/images/projects/theclosetclique/app-shop.webp"
+ogImage: "../../assets/images/projects/theclosetclique/website.webp"
 canonical: "https://theclosetclique.com/"
 
 locale: "en"
@@ -113,7 +115,7 @@ I worked on it as a **Senior Software Engineer at NSPROS**, the company that bui
 
 The project went from brief to MVP in five months. The app now has **2,672 users**, and **316 students** are on the waitlist for their school's Clique.
 
-![The Closet Clique website](/assets/images/projects/theclosetclique/website.webp)
+![The Closet Clique website](../../assets/images/projects/theclosetclique/website.webp)
 
 <a href="https://theclosetclique.com/" target="_blank" rel="noopener noreferrer">View live site →</a>
 &nbsp;·&nbsp;
@@ -153,9 +155,9 @@ The dashboard runs the marketplace: schools and Cliques, users, products, rental
 
 **School verification** is handled from here. Admins register schools and Cliques in the dashboard, and students then sign up with their school or college email address.
 
-![Admin dashboard: Clique list](/assets/images/projects/theclosetclique/admin-cliques.webp)
+![Admin dashboard: Clique list](../../assets/images/projects/theclosetclique/admin-cliques.webp)
 
-![Admin dashboard: rentals across Cliques, with student details blurred](/assets/images/projects/theclosetclique/admin-rentals.webp)
+![Admin dashboard: rentals across Cliques, with student details blurred](../../assets/images/projects/theclosetclique/admin-rentals.webp)
 
 ### Analytics: the hardest problem
 
@@ -168,11 +170,11 @@ I solved it by working closely with Mia: sharing progress and previews, and fold
 - **Why do rentals get cancelled?** Decline rate, cancellations by owner, fees at risk, how often a reason is captured, declines over time, and a request funnel, with filters by Clique, school and date range.
 - **What needs attention?** Failed payments, waitlist entries and recovery requests waiting on an admin.
 
-![Admin dashboard overview with sales and revenue analytics, figures blurred](/assets/images/projects/theclosetclique/admin-dashboard.webp)
+![Admin dashboard overview with sales and revenue analytics, figures blurred](../../assets/images/projects/theclosetclique/admin-dashboard.webp)
 
-![Rental decline analytics, figures blurred](/assets/images/projects/theclosetclique/admin-declines.webp)
+![Rental decline analytics, figures blurred](../../assets/images/projects/theclosetclique/admin-declines.webp)
 
-![All-time revenue summary and funnels, figures blurred](/assets/images/projects/theclosetclique/admin-revenue.webp)
+![All-time revenue summary and funnels, figures blurred](../../assets/images/projects/theclosetclique/admin-revenue.webp)
 
 ## The iOS app
 
@@ -184,11 +186,15 @@ Payments run through **Stripe Connect**, so students pay each other directly in 
 
 <div class="article-two-up" role="group" aria-label="The Closet Clique iOS app screenshots">
 <figure>
-<img src="/assets/images/projects/theclosetclique/app-home-clique.webp" alt="The Closet Clique iOS app home screen with the student's Cliques, people they follow and favorites" loading="lazy" decoding="async" />
+
+![The Closet Clique iOS app home screen with the student's Cliques, people they follow and favorites](../../assets/images/projects/theclosetclique/app-home-clique.webp)
+
 <figcaption>Home: your Cliques, people you follow and favorites.</figcaption>
 </figure>
 <figure>
-<img src="/assets/images/projects/theclosetclique/app-shop.webp" alt="The Closet Clique iOS app shop screen with categories and items to rent" loading="lazy" decoding="async" />
+
+![The Closet Clique iOS app shop screen with categories and items to rent](../../assets/images/projects/theclosetclique/app-shop.webp)
+
 <figcaption>Shop: search and browse items to rent or buy.</figcaption>
 </figure>
 </div>

@@ -23,7 +23,7 @@ const metricSchema = z.object({
 
   const projectCaseStudyCollection = defineCollection({
     type: "content",
-    schema: z.object({
+    schema: ({ image }) => z.object({
       // Core identity
       title: z.string().min(1),
       
@@ -35,6 +35,7 @@ const metricSchema = z.object({
       updatedDate: z.coerce.date().optional(),
       status: z.enum(["live", "beta", "pre-launch", "in-progress", "archived"]),
       featured: z.boolean().default(false),
+      featuredOrder: z.number().optional(), // position on the homepage, lowest first
       draft: z.boolean().default(false),
   
       // Positioning
@@ -71,15 +72,17 @@ const metricSchema = z.object({
   
       // Impact
       metrics: z.array(metricSchema).default([]),
+      outcome: z.string().max(140).optional(), // one-line result for cards and the summary
       outcomesSummary: z.array(z.string()).default([]),
 
       // Idea → shipped story, rendered as a timeline on the detail page
       journey: z.array(journeyStepSchema).default([]),
   
       // Media / SEO
-      coverImage: z.string().optional(), // local path in /public
-      gallery: z.array(z.string()).default([]),
-      ogImage: z.string().optional(),
+      // Paths relative to the .md file, e.g. "../../assets/images/projects/x/cover.png"
+      coverImage: image().optional(),
+      gallery: z.array(image()).default([]),
+      ogImage: image().optional(),
       canonical: z.string().url().optional(),
   
       // Meta

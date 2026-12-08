@@ -1,28 +1,50 @@
 ---
-import { getCollection, type CollectionEntry } from "astro:content";
 import Layout from "../../layouts/Layout.astro";
 import ContentPreview from "../../components/ContentPreview.astro";
 import ProjectSummary from "../../components/ProjectSummary.astro";
+import ProjectNav from "../../components/ProjectNav.astro";
+import ContactCTA from "../../components/ContactCTA.astro";
+import { getImage } from "astro:assets";
+import { getProjects, type Project } from "../../utils/projects";
 
 interface Props {
-    project: CollectionEntry<"projects">;
+    project: Project;
+    prev?: Project;
+    next?: Project;
 }
 
 export async function getStaticPaths() {
-    const projects = await getCollection("projects", ({ data }) => !data.draft);
+    // Same order as the /projects list, so prev/next match what visitors see there
+    const projects = await getProjects();
 
-    return projects.map((project) => ({
+    return projects.map((project, i) => ({
         params: { slug: project.slug },
-        props: { project },
+        props: { project, prev: projects[i - 1], next: projects[i + 1] },
     }));
 }
 
-const { project } = Astro.props;
+const { project, prev, next } = Astro.props;
 const { Content } = await project.render();
+const { data } = project;
+
+// Social preview: a 1200px JPEG, the size Open Graph cards expect
+const socialSource = data.ogImage ?? data.coverImage;
+const socialImage = socialSource
+    ? (await getImage({ src: socialSource, width: 1200, format: "jpg" })).src
+    : undefined;
 ---
 
-<Layout title={`${project.data.title} | Victor Alvarado`} description={project.data.description}>
-    <ContentPreview entry={project} Content={Content}>
-        <ProjectSummary data={project.data} />
+<Layout
+    title={`${data.title} | Victor Alvarado`}
+    description={data.description}
+    image={socialImage}
+    type="article"
+    publishedTime={data.publishDate}
+    modifiedTime={data.updatedDate}
+>
+    <ContentPreview entry={project} Content={Content} backHref="/projects/" backLabel="All projects">
+        <ProjectSummary data={data} />
     </ContentPreview>
+    <ProjectNav prev={prev} next={next} />
+    <ContactCTA />
 </Layout>

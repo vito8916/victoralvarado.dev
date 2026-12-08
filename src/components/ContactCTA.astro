@@ -1,0 +1,77 @@
+---
+import { SITE } from "../config";
+
+interface Props {
+    title?: string;
+    /** Hide on pages that already show the availability line */
+    showAvailability?: boolean;
+}
+
+const { title = "Need something like this?", showAvailability = true } = Astro.props;
+---
+
+<section class="container contact-cta" aria-labelledby="contact-cta-title">
+    {showAvailability && (
+        <p class="availability">
+            <span class="dot" aria-hidden="true"></span>
+            Available for remote work: senior full-stack and product engineer roles, and consulting projects.
+        </p>
+    )}
+    <h2 id="contact-cta-title">{title}</h2>
+    <p>I take products from idea to shipped, across web, mobile and admin tools. Tell me what you're building.</p>
+    <ul class="actions">
+        <li><a class="primary" href={`mailto:${SITE.email}`}>{SITE.email}</a></li>
+        <li><a href={SITE.bookingUrl} target="_blank" rel="noopener noreferrer">Book a call →</a></li>
+        <li><a href={SITE.linkedinUrl} target="_blank" rel="noopener noreferrer">LinkedIn →</a></li>
+    </ul>
+</section>
+
+<style>
+    .contact-cta {
+        margin-top: var(--spacing-l);
+        margin-bottom: var(--spacing-l);
+        padding-top: var(--spacing);
+        padding-bottom: var(--spacing);
+        border-top: 1px solid color-mix(in oklab, var(--color-text) 30%, transparent);
+    }
+
+    .contact-cta h2 {
+        font-size: 1.5rem;
+        margin: var(--spacing-s) 0;
+    }
+
+    .contact-cta p {
+        margin: 0 0 var(--spacing-s);
+    }
+
+    .availability {
+        display: flex;
+        align-items: center;
+        gap: 0.5rem;
+        font-size: var(--font-s);
+    }
+
+    .dot {
+        flex-shrink: 0;
+        width: 0.6rem;
+        height: 0.6rem;
+        border-radius: 50%;
+        background-color: #22c55e;
+    }
+
+    .actions {
+        list-style: none;
+        padding: 0;
+        margin: var(--spacing) 0 0;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.75rem 1.25rem;
+        align-items: center;
+    }
+
+    .actions .primary {
+        font-weight: 600;
+        color: var(--color-primary);
+        overflow-wrap: anywhere;
+    }
+</style>

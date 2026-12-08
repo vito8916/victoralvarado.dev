@@ -2,10 +2,12 @@
 title: "BPFairValue"
 description: "Web platform for options traders—proprietary fair value pricing, premarket levels of interest (LOI), a fair-value screener, market insights, and subscription onboarding for a beta launch."
 excerpt: "BPFairValue turns fair value signals into a product: marketing site, authenticated tool surfaces, and pricing tuned for an active-trader audience."
+outcome: "2,000+ paying subscribers, with about 60% of landing-page visitors starting signup."
 publishDate: 2026-04-19
 updatedDate: 2026-04-19
 status: "live"
 featured: true
+featuredOrder: 3
 draft: false
 
 client: "BPFairValue"
@@ -13,7 +15,10 @@ company: "BPFairValue"
 industry: "Fintech / Options trading"
 engagementType: "contract"
 timeline: "2024 – Present"
-myRole: "Full-stack engineer (web app, product UI, integrations, and go-to-market pages)"
+myRole: "Full-stack engineer"
+responsibilities:
+  - "Built the web app, product UI and integrations."
+  - "Built the marketing and go-to-market pages."
 team:
   - "Client: trading methodology, product direction, and compliance-facing copy"
   - "Engineering: frontend, application architecture, and subscription flows"
@@ -62,13 +67,13 @@ outcomesSummary:
   - "Scored 100 / 100 / 100 on Lighthouse Performance, Best Practices, and SEO (93 Accessibility) on the marketing site."
   - "Unified marketing and application surfaces — Fair Value, premarket LOI, Screener, Insights, and Blog — under a single, trader-first visual system."
 
-coverImage: "/assets/images/projects/bpfv/landing-page.png"
+coverImage: "../../assets/images/projects/bpfv/landing-page.png"
 gallery:
-  - "/assets/images/projects/bpfv/fair-value-tool.png"
-  - "/assets/images/projects/bpfv/screener-tool.png"
-  - "/assets/images/projects/bpfv/atr-tool.png"
-  - "/assets/images/projects/bpfv/tools.png"
-ogImage: "/assets/images/projects/bpfv/landing-page.png"
+  - "../../assets/images/projects/bpfv/fair-value-tool.png"
+  - "../../assets/images/projects/bpfv/screener-tool.png"
+  - "../../assets/images/projects/bpfv/atr-tool.png"
+  - "../../assets/images/projects/bpfv/tools.png"
+ogImage: "../../assets/images/projects/bpfv/landing-page.png"
 canonical: "https://bpfairvalue.com/"
 
 locale: "en"
@@ -81,7 +86,7 @@ readingTime: "6 min"
 
 I focused on turning that methodology into a **credible, fast web product**: marketing narrative, **tooling UI**, and **monetization** paths that match how traders evaluate software.
 
-![BPFairValue — marketing experience](/assets/images/projects/bpfv/landing-page.png)
+![BPFairValue — marketing experience](../../assets/images/projects/bpfv/landing-page.png)
 
 <a href="https://bpfairvalue.com/" target="_blank" rel="noopener noreferrer">View live →</a>
 
@@ -115,19 +120,27 @@ The in-app experience prioritizes **scanning and comparison**: traders need to m
 
 <div class="article-two-up" role="group" aria-label="BPFairValue Fair Value and Screener tools">
 <figure>
-<img src="/assets/images/projects/bpfv/fair-value-tool.png" alt="BPFairValue — Fair Value tool interface" loading="lazy" decoding="async" />
+
+![BPFairValue — Fair Value tool interface](../../assets/images/projects/bpfv/fair-value-tool.png)
+
 </figure>
 <figure>
-<img src="/assets/images/projects/bpfv/screener-tool.png" alt="BPFairValue — Screener tool interface" loading="lazy" decoding="async" />
+
+![BPFairValue — Screener tool interface](../../assets/images/projects/bpfv/screener-tool.png)
+
 </figure>
 </div>
 
 <div class="article-two-up" role="group" aria-label="BPFairValue additional tool views">
 <figure>
-<img src="/assets/images/projects/bpfv/atr-tool.png" alt="BPFairValue — supplementary analysis tool" loading="lazy" decoding="async" />
+
+![BPFairValue — supplementary analysis tool](../../assets/images/projects/bpfv/atr-tool.png)
+
 </figure>
 <figure>
-<img src="/assets/images/projects/bpfv/tools.png" alt="BPFairValue — tools overview" loading="lazy" decoding="async" />
+
+![BPFairValue — tools overview](../../assets/images/projects/bpfv/tools.png)
+
 </figure>
 </div>
 

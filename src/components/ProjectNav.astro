@@ -1,0 +1,64 @@
+---
+import type { Project } from "../utils/projects";
+
+interface Props {
+    prev?: Project;
+    next?: Project;
+}
+
+const { prev, next } = Astro.props;
+---
+
+{(prev || next) && (
+    <nav class="container project-nav" aria-label="More projects">
+        {prev ? (
+            <a href={`/projects/${prev.slug}/`} class="prev">
+                <small>← Previous project</small>
+                <span>{prev.data.title}</span>
+            </a>
+        ) : <span />}
+        {next ? (
+            <a href={`/projects/${next.slug}/`} class="next">
+                <small>Next project →</small>
+                <span>{next.data.title}</span>
+            </a>
+        ) : <span />}
+    </nav>
+)}
+
+<style>
+    .project-nav {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: var(--spacing);
+        margin-top: var(--spacing-l);
+    }
+
+    .project-nav a {
+        display: flex;
+        flex-direction: column;
+        gap: 0.25rem;
+        padding: var(--spacing-s);
+        border: 1px solid color-mix(in oklab, var(--color-text) 30%, transparent);
+        border-radius: 0.375rem;
+        text-decoration: none;
+    }
+
+    .project-nav a:hover {
+        border-color: var(--color-primary);
+    }
+
+    .project-nav small {
+        font-size: var(--font-xs);
+        color: var(--color-text);
+    }
+
+    .project-nav span {
+        color: var(--color-titles);
+        font-weight: 600;
+    }
+
+    .project-nav .next {
+        text-align: right;
+    }
+</style>

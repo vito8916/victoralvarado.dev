@@ -5,7 +5,7 @@ import Footer from '../components/Footer.astro';
 import Aboutme from "../components/Aboutme.astro";
 import FeatureProjects from "../components/FeatureProjects.astro";
 import Menu from "../components/Menu.jsx";
-import Alert from "../components/Alert.astro";
+import ContactCTA from "../components/ContactCTA.astro";
 ---
 
 <Layout title="Victor Alvarado | Software Engineer">
@@ -21,6 +21,7 @@ import Alert from "../components/Alert.astro";
         <section class="container">
             <FeatureProjects/>
         </section>
+        <ContactCTA title="Let's work together" showAvailability={false}/>
     </main>
 </Layout>
 
