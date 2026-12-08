@@ -1,30 +1,39 @@
 ---
 title: "Chambitas"
-description: "Home-services marketplace for Honduras: verified tradespeople, clear prices, arrival codes and card payment charged only when the job is done. Mobile app, admin dashboard and waitlist site, built as CTO."
-excerpt: "A home-services marketplace for Honduras, taken from a friend's concept to a built mobile app, admin dashboard and live waitlist site in four months."
+description: "Home-services marketplace for Honduras: verified tradespeople, clear prices, arrival codes and card payment captured only when the job is done. Mobile app, admin dashboard and website, built as CTO."
+excerpt: "A home-services marketplace for Honduras, taken from a friend's concept to a mobile app in store review, an admin dashboard and a live waitlist site in four months."
 publishDate: 2026-12-07
 status: "pre-launch"
 featured: true
 draft: false
 
-industry: "Home services / Marketplace"
 company: "Colmena Technology"
+industry: "Home services / Marketplace"
 engagementType: "personal"
 timeline: "Jun 2026 – Present"
 myRole: "Product engineer and CTO: refined the concept into the MVP, built the mobile app, admin dashboard and website, and shaped the business model"
+team:
+  - "Victor Alvarado: product engineer and CTO"
+  - "Eduardo: business administration, original concept"
+  - "Juan: product manager"
+  - "Joseph: junior developer"
 
 stack:
-  - "Next.js"
-  - "TypeScript"
   - "React Native"
   - "Expo"
+  - "Next.js"
+  - "TypeScript"
   - "Supabase"
-  - "Card payments"
+  - "PostgreSQL"
+  - "Edge Functions"
+  - "Row Level Security"
+  - "Realtime"
+  - "ROKI Connect"
 platforms:
-  - "Web"
   - "Mobile (iOS)"
   - "Mobile (Android)"
   - "Admin dashboard"
+  - "Web"
 
 links:
   live: "https://chambitashn.com/"
@@ -32,6 +41,7 @@ links:
 tags:
   - "Marketplace"
   - "Two-sided product"
+  - "Business model"
   - "Trust & safety"
   - "Payments"
   - "Honduras"
@@ -39,34 +49,38 @@ categories:
   - "Case Study"
 
 metrics:
-  - label: "On the waitlist"
-    value: "150"
   - label: "Idea to live site"
     value: "4 months"
-  - label: "Website launch"
-    value: "Oct 1, 2026"
+  - label: "On the waitlist"
+    value: "150"
+  - label: "Services in the catalog"
+    value: "35"
+  - label: "Apps in store review"
+    value: "iOS + Android"
 
 journey:
   - stage: "Idea"
     date: "Jun 2026"
-    detail: "A friend brought me the Chambitas concept. The problem: finding a trusted electrician or plumber in Tegucigalpa still means asking for numbers in WhatsApp groups, with no way to know who is coming to your door or what it will cost."
+    detail: "Eduardo brought me the Chambitas concept: hiring a plumber or electrician in Tegucigalpa still means asking for numbers in WhatsApp groups, with no way to know who is coming or what it will cost."
   - stage: "From concept to MVP"
-    detail: "Refined the original concept into an MVP for the Honduran market and shaped the business model: a two-sided marketplace designed around trust: ID-verified tradespeople, arrival codes, reviews only from real customers, and card payment charged only after the job is done."
+    date: "Jun 2026"
+    detail: "Replaced the subscription model with free sign-up and commissions on both sides, added arrival codes, cut onboarding friction, and scoped the launch to six trades picked by survey."
   - stage: "Build"
     date: "Jul 2026"
-    detail: "Started development of the iOS and Android app with React Native and Expo on a Supabase backend, plus the admin dashboard and a Next.js marketing and waitlist site."
-  - stage: "Waitlist launch"
+    detail: "Started the iOS and Android app (React Native, Expo), the admin dashboard and the website, on Supabase with card payments through ROKI Connect."
+  - stage: "Website launch"
     date: "Oct 1, 2026"
-    detail: "Launched chambitashn.com to collect customers and tradespeople, and onboard and verify tradespeople before the public launch."
-  - stage: "Next"
-    detail: "Public launch in Tegucigalpa and Comayagüela on iOS and Android, starting with six trades."
+    detail: "Launched chambitashn.com to grow the waitlist and onboard tradespeople before the public launch. 150 people have signed up."
+  - stage: "Store review"
+    date: "Dec 2026"
+    detail: "The app is in App Store and Google Play review, ready for the public launch in Tegucigalpa and Comayagüela."
 
 coverImage: "/assets/images/projects/chambitas/cover.png"
 gallery:
-  - "/assets/images/projects/chambitas/como-funciona.png"
-  - "/assets/images/projects/chambitas/pago.png"
-  - "/assets/images/projects/chambitas/confianza.png"
-  - "/assets/images/projects/chambitas/chamberos.png"
+  - "/assets/images/projects/chambitas/app-client-home.webp"
+  - "/assets/images/projects/chambitas/app-job-tracking.webp"
+  - "/assets/images/projects/chambitas/app-track-record.webp"
+  - "/assets/images/projects/chambitas/admin-dashboard.webp"
 ogImage: "/assets/images/projects/chambitas/cover.png"
 
 locale: "en"
@@ -76,71 +90,137 @@ locale: "en"
 
 [**Chambitas**](https://chambitashn.com/) is a home-services marketplace for **Tegucigalpa and Comayagüela, Honduras**. Customers book electricians, plumbers, cleaners, painters, gardeners and tutors from their phone. The tradespeople, called *chamberos*, are ID-verified, set their own prices, and get paid through the app.
 
-I'm the product engineer behind Chambitas and the CTO of **Colmena Technology**, the Honduran company that owns it. A friend brought me the original concept in June 2026. I refined it into an MVP for the Honduran market, helped shape the business strategy and model, and built the three products: the mobile app, the admin dashboard and the website. The website launched on October 1, 2026, four months after the idea, and has 150 people on the waitlist.
+I'm the product engineer behind Chambitas and the CTO of **Colmena Technology**, the Honduran company that owns it. My friend Eduardo brought me the original concept in June 2026. I turned it into an MVP for the Honduran market, reworked the business model with the team, and built the three products: the mobile app, the admin dashboard and the website.
 
-![Chambitas waitlist site, desktop](/assets/images/projects/chambitas/cover.png)
+The website launched on October 1, 2026, four months after the idea, and has 150 people on the waitlist. The iOS and Android apps are in store review.
+
+![Chambitas website, desktop](/assets/images/projects/chambitas/cover.png)
 
 ## The problem
 
 In Honduras, hiring someone to fix something at home usually starts in a WhatsApp group: someone shares a number, and you hope for the best.
 
 - **Customers** don't know who is coming to their door, how good they are, or what the final price will be.
-- **Tradespeople** have years of experience but no way to prove it, and often have to chase customers to get paid.
-- **Cash and upfront payments** leave both sides exposed when a job goes wrong.
+- **Tradespeople** have years of experience but no way to prove it. Their work history and income exist only in their heads, so they can't use them to access credit or other benefits.
+- **Cash** costs everyone time: customers withdraw it from banks or ATMs, often paying fees and fuel just to pay for a job.
 
-## The product
+## From concept to MVP
 
-Chambitas is one app with two sides. Customers pick between two ways to hire:
+Eduardo's concept came with a full set of mockups. It was a strong starting point, and I used it to decide what the first version needed, what to change, and what could wait.
 
-- **Choose yourself**: browse profiles, past jobs and reviews, then book a time.
-- **Post a job and get quotes**: describe what you need and tradespeople send their price.
+![Eduardo's original concept mockups: sign-up, role selection and home screens](/assets/images/projects/chambitas/concept-mockups.webp)
 
-Booking, chat, favorites and status notifications all live in the app, and the customer sees the full total before booking.
+### A fairer business model
 
-![How it works: search, book, get the job done](/assets/images/projects/chambitas/como-funciona.png)
+The original concept charged tradespeople a monthly subscription, plus extra fees for each additional trade and for multiple profiles. That put the whole cost on the people with the fewest resources.
 
-## Designing for trust
+We also considered a **credits** model, where tradespeople buy credits that are used up each time they win a job. I first argued for it, then turned against it: it still put the entire financial burden on the tradesperson while the customer, who usually has more purchasing power, paid nothing.
 
-Letting a stranger into your home is the core risk, so trust features drove the design rather than being added at the end:
+I replaced both with the model we're launching:
 
-- **Verified identity**: every tradesperson's national ID (DNI) is reviewed before they can take jobs.
-- **Arrival code**: the customer gets a four-digit code and gives it to the tradesperson on arrival, confirming the right person showed up.
-- **Real reviews**: only customers who booked and paid for a job can rate it.
-- **Levels**: tradespeople move from *Nuevo* to *Oficial*, *Maestro* and *Maestro de Confianza* as they complete good jobs, so experience is visible at a glance.
+- **Free sign-up, no monthly fee.** Tradespeople can list up to two trades. Multiple profiles aren't allowed for now.
+- **Commission on both sides**, with the larger share on the customer: a 10% service fee for customers and an 8% commission for tradespeople, charged only on paid jobs.
+- **Card payments in the app**, which also saves customers the trip to the ATM.
 
-![Trust features and tradesperson levels](/assets/images/projects/chambitas/confianza.png)
+The long-term goal is to help tradespeople formalize their work. Every completed job builds a verifiable record of their experience and income, something they've never had.
 
-## Protected payments
+### Trust without friction
 
-Payment follows the job, not the other way around:
+Letting a stranger into your home is the core risk, so trust features had to work without slowing anyone down:
 
-1. The customer books with a card, and nothing is charged yet.
-2. The tradesperson arrives and does the work, confirmed with the arrival code.
-3. The card is charged when the job is finished. If something went wrong, the customer reports it and the case is reviewed before charging.
+- **Arrival code.** My idea, borrowed from Uber: the customer gives the tradesperson a four-digit code on arrival, confirming the right person showed up. It adds security for both sides at almost no cost to the user.
+- **Staged onboarding.** The app asks tradespeople for their DNI and criminal record, but they can create their account first and upload the criminal record later. This keeps sign-up short without dropping the check.
+- **Levels.** Juan, our product manager, proposed levels for tradespeople: *Nuevo*, *Oficial*, *Maestro* and *Maestro de Confianza*, earned through completed jobs in each trade. I implemented them.
+- **Real reviews.** Only customers who booked and paid for a job can rate it.
 
-Cancelling is free up to 24 hours before the job. Customers pay a 10% service fee on top of the tradesperson's price. Tradespeople pay no monthly fee, only an 8% commission on paid jobs, and receive payouts to a local bank account.
+### A focused launch
+
+We launched with the six trades that came out on top in a survey: electrical, plumbing, cleaning, painting, gardening and tutoring. We started in Tegucigalpa because the whole team lives there, so we can move around the city and keep close control of the first jobs.
+
+## The app
+
+Customers can hire in two ways: pick a tradesperson directly, or post a job and receive quotes. Every booking shows the full price before the customer confirms.
+
+<div class="article-two-up" role="group" aria-label="Customer screens">
+<figure>
+<img src="/assets/images/projects/chambitas/app-client-home.webp" alt="Customer home screen with categories and services nearby" loading="lazy" decoding="async" />
+<figcaption>Customer home: categories, services nearby and featured tradespeople.</figcaption>
+</figure>
+<figure>
+<img src="/assets/images/projects/chambitas/app-service-detail.webp" alt="Service detail with price, duration, tradesperson and availability" loading="lazy" decoding="async" />
+<figcaption>Service detail: fixed price, duration, what's included and real availability.</figcaption>
+</figure>
+</div>
+
+Each job has a live timeline, from request to arrival code to completion, with a chat to coordinate access.
+
+<div class="article-two-up" role="group" aria-label="Job and tradesperson screens">
+<figure>
+<img src="/assets/images/projects/chambitas/app-job-tracking.webp" alt="Job timeline from request to completion" loading="lazy" decoding="async" />
+<figcaption>Job tracking: every step is timestamped.</figcaption>
+</figure>
+<figure>
+<img src="/assets/images/projects/chambitas/app-my-services.webp" alt="Tradesperson's list of services with prices and durations" loading="lazy" decoding="async" />
+<figcaption>Tradespeople set their own services, prices and durations.</figcaption>
+</figure>
+</div>
+
+Tradespeople get their own home screen with requests to answer, upcoming jobs and earnings, plus a track record of jobs, levels and income they can share.
+
+<div class="article-two-up" role="group" aria-label="Tradesperson screens">
+<figure>
+<img src="/assets/images/projects/chambitas/app-chambero-home.webp" alt="Tradesperson home with requests, earnings and upcoming jobs" loading="lazy" decoding="async" />
+<figcaption>Tradesperson home: requests, earnings and next jobs.</figcaption>
+</figure>
+<figure>
+<img src="/assets/images/projects/chambitas/app-track-record.webp" alt="Track record screen with income, jobs per month and levels" loading="lazy" decoding="async" />
+<figcaption>Track record: the verifiable work history they never had.</figcaption>
+</figure>
+</div>
+
+## Payments
+
+Payments run through **ROKI Connect**. The amount is **authorized when the job is booked** and **captured when the job is marked as completed**, so customers never pay for work that didn't happen. If something goes wrong, the customer reports it from the app and the case is reviewed before the charge is captured. Tradespeople receive payouts to a local bank account.
 
 ![Protected payment flow and arrival code](/assets/images/projects/chambitas/pago.png)
 
-## The tradesperson side
+## The hardest problem: scheduling
 
-A marketplace needs supply before launch, so the tradesperson experience got the same attention as the customer one. Each completed job builds a public track record, and an earnings and history view shows income, jobs per month and level progress.
+The hardest challenge wasn't technical. It was logistics: setting fair rules for bookings, cancellations and no-shows, and matching the schedules of tradespeople and customers.
 
-Tradespeople can sign up from the waitlist site today and get verified before the public launch, so the marketplace opens with supply in place.
+- **Standard bookings** are made at least 24 hours ahead and can be cancelled for free up to 24 hours before the job.
+- **Bookings inside a 12-hour window** can't be cancelled, and the app tells the customer before they book.
+- **Immediate availability** ("Ya mismo") is a separate scheduling mode for trades like plumbing and electrical, so customers can book emergency jobs.
 
-![Tradesperson profile, earnings and levels](/assets/images/projects/chambitas/chamberos.png)
+## The admin dashboard
+
+The admin dashboard runs the whole marketplace: the service catalog, users and their DNI and document reviews, bookings and orders, refunds and disputes, payouts, reviews, analytics, the app's home banners and the cities where Chambitas operates.
+
+Each service has its own set of questions and search aliases, so customers find the right service with the words they actually use. The catalog has 35 services, 139 questions and 220 aliases.
+
+![Admin dashboard overview](/assets/images/projects/chambitas/admin-dashboard.webp)
+
+![Admin service catalog](/assets/images/projects/chambitas/admin-services.webp)
 
 ## Tech stack
 
 | Layer | Choices |
 |-------|---------|
 | Mobile app (iOS & Android) | **React Native** with **Expo** |
-| Marketing & waitlist site | **Next.js**, **TypeScript** |
-| Backend | **Supabase** |
-| Payments | Card payments in the app, charged on job completion |
+| Website | **Next.js**, **TypeScript** |
+| Admin dashboard | Catalog, users, orders, disputes, payouts and analytics |
+| Backend | **Supabase**: Postgres, Auth, Row Level Security, Edge Functions, database triggers, Realtime for chat, Storage for documents |
+| Payments | **ROKI Connect**: authorize on booking, capture on completion |
+
+## Team
+
+- **Victor Alvarado**: product engineer and CTO. Product, architecture, mobile app, admin dashboard and website.
+- **Eduardo**: business administration and the original concept.
+- **Juan**: product manager. Proposed the tradesperson levels.
+- **Joseph**: junior developer.
 
 ## Where it is now
 
-- **Shipped**: the waitlist site at [chambitashn.com](https://chambitashn.com/), live since October 1, 2026, with 150 people on the waitlist.
-- **Built**: the iOS and Android app and the admin dashboard, ready for the public launch.
-- **Launching with**: six trades (electrical, plumbing, cleaning, painting, gardening and tutoring), with carpentry, masonry, refrigeration, locksmithing and pest control planned next.
+- **Live**: the website at [chambitashn.com](https://chambitashn.com/), since October 1, 2026, with 150 people on the waitlist.
+- **In review**: the iOS and Android apps, in App Store and Google Play review.
+- **Next**: public launch in Tegucigalpa and Comayagüela with six trades. Carpentry, masonry, refrigeration, locksmithing and pest control come after.
