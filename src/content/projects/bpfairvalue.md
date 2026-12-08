@@ -2,7 +2,7 @@
 title: "BPFairValue"
 description: "Subscription platform for options traders: fair value prices, premarket levels of interest, a screener and market insights. I designed and built it end to end, from brief to launch in four months."
 excerpt: "A subscription platform for options traders, taken from a client brief to a paid launch in four months. I designed and built the whole product."
-outcome: "Brief to paid launch in four months, then 600 subscribers, with about 30% of visitors signing up."
+outcome: "Brief to paid launch in four months, then grew to 600 subscribers."
 publishDate: 2026-04-19
 updatedDate: 2026-12-08
 status: "on-hold"
