@@ -72,9 +72,9 @@ outcomesSummary:
   - "Established a Sanity content model with embedded Studio at /studio so marketing copy moves off hardcoded strings incrementally, on the client's schedule."
   - "Wired client-side quote and contact forms with React Hook Form, and set up React Email templates for maintainable transactional email."
 
-coverImage: "/assets/images/projects/speed-ac/cover.png"
+coverImage: "../../assets/images/projects/speed-ac/cover.png"
 gallery: []
-ogImage: "/assets/images/projects/speed-ac/cover.png"
+ogImage: "../../assets/images/projects/speed-ac/cover.png"
 
 locale: "en"
 readingTime: "5 min"
@@ -88,7 +88,7 @@ HVAC companies compete on trust, speed, and clarity. **Speed AC** needed a moder
 
 **speed-ac** is a **Next.js** marketing website for a **South Florida** HVAC contractor. The experience is built around clear service messaging, **service-area** coverage, and **lead capture** (quote and contact). Content is backed by **Sanity**: global settings, navigation, pages, services, service areas, testimonials, blog material, and **SEO** fields—editable through **Sanity Studio** mounted at **`/studio`** inside the same app.
 
-![Speed AC marketing site](/assets/images/projects/speed-ac/cover.png)
+![Speed AC marketing site](../../assets/images/projects/speed-ac/cover.png)
 
 <a href="https://speedairconditioning.com" target="_blank" rel="noopener noreferrer">View live →</a>
 

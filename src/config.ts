@@ -8,8 +8,6 @@ export type Site = {
     email: string;
     bookingUrl: string;
     linkedinUrl: string;
-    /** Path to the resume PDF in /public. Leave empty until the file exists. */
-    resumeUrl: string;
 };
 
 export const SITE: Site = {
@@ -22,5 +20,4 @@ export const SITE: Site = {
     email: "victoralvarado.dev@gmail.com",
     bookingUrl: "https://cal.com/victor-alvarado-8fq1zq/30min",
     linkedinUrl: "https://www.linkedin.com/in/victor-alvaradohn",
-    resumeUrl: "",
 };

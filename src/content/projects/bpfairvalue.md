@@ -67,13 +67,13 @@ outcomesSummary:
   - "Scored 100 / 100 / 100 on Lighthouse Performance, Best Practices, and SEO (93 Accessibility) on the marketing site."
   - "Unified marketing and application surfaces — Fair Value, premarket LOI, Screener, Insights, and Blog — under a single, trader-first visual system."
 
-coverImage: "/assets/images/projects/bpfv/landing-page.png"
+coverImage: "../../assets/images/projects/bpfv/landing-page.png"
 gallery:
-  - "/assets/images/projects/bpfv/fair-value-tool.png"
-  - "/assets/images/projects/bpfv/screener-tool.png"
-  - "/assets/images/projects/bpfv/atr-tool.png"
-  - "/assets/images/projects/bpfv/tools.png"
-ogImage: "/assets/images/projects/bpfv/landing-page.png"
+  - "../../assets/images/projects/bpfv/fair-value-tool.png"
+  - "../../assets/images/projects/bpfv/screener-tool.png"
+  - "../../assets/images/projects/bpfv/atr-tool.png"
+  - "../../assets/images/projects/bpfv/tools.png"
+ogImage: "../../assets/images/projects/bpfv/landing-page.png"
 canonical: "https://bpfairvalue.com/"
 
 locale: "en"
@@ -86,7 +86,7 @@ readingTime: "6 min"
 
 I focused on turning that methodology into a **credible, fast web product**: marketing narrative, **tooling UI**, and **monetization** paths that match how traders evaluate software.
 
-![BPFairValue — marketing experience](/assets/images/projects/bpfv/landing-page.png)
+![BPFairValue — marketing experience](../../assets/images/projects/bpfv/landing-page.png)
 
 <a href="https://bpfairvalue.com/" target="_blank" rel="noopener noreferrer">View live →</a>
 
@@ -120,19 +120,27 @@ The in-app experience prioritizes **scanning and comparison**: traders need to m
 
 <div class="article-two-up" role="group" aria-label="BPFairValue Fair Value and Screener tools">
 <figure>
-<img src="/assets/images/projects/bpfv/fair-value-tool.png" alt="BPFairValue — Fair Value tool interface" loading="lazy" decoding="async" />
+
+![BPFairValue — Fair Value tool interface](../../assets/images/projects/bpfv/fair-value-tool.png)
+
 </figure>
 <figure>
-<img src="/assets/images/projects/bpfv/screener-tool.png" alt="BPFairValue — Screener tool interface" loading="lazy" decoding="async" />
+
+![BPFairValue — Screener tool interface](../../assets/images/projects/bpfv/screener-tool.png)
+
 </figure>
 </div>
 
 <div class="article-two-up" role="group" aria-label="BPFairValue additional tool views">
 <figure>
-<img src="/assets/images/projects/bpfv/atr-tool.png" alt="BPFairValue — supplementary analysis tool" loading="lazy" decoding="async" />
+
+![BPFairValue — supplementary analysis tool](../../assets/images/projects/bpfv/atr-tool.png)
+
 </figure>
 <figure>
-<img src="/assets/images/projects/bpfv/tools.png" alt="BPFairValue — tools overview" loading="lazy" decoding="async" />
+
+![BPFairValue — tools overview](../../assets/images/projects/bpfv/tools.png)
+
 </figure>
 </div>
 

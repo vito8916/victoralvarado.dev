@@ -60,9 +60,7 @@ outcomesSummary:
   - "Kept the package at ~4.4KB minified with zero runtime dependencies — safe to drop into any React project without bloat."
   - "Maintained a focused API (strings, speed, deleteSpeed, pause, loop) that covers the common cases without feature sprawl."
 
-coverImage: ""
 gallery: []
-ogImage: ""
 canonical: "https://www.npmjs.com/package/react-simple-typewriter-vb"
 
 confidentiality: ""

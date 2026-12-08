@@ -4,6 +4,7 @@ import ContentPreview from "../../components/ContentPreview.astro";
 import ProjectSummary from "../../components/ProjectSummary.astro";
 import ProjectNav from "../../components/ProjectNav.astro";
 import ContactCTA from "../../components/ContactCTA.astro";
+import { getImage } from "astro:assets";
 import { getProjects, type Project } from "../../utils/projects";
 
 interface Props {
@@ -25,12 +26,18 @@ export async function getStaticPaths() {
 const { project, prev, next } = Astro.props;
 const { Content } = await project.render();
 const { data } = project;
+
+// Social preview: a 1200px JPEG, the size Open Graph cards expect
+const socialSource = data.ogImage ?? data.coverImage;
+const socialImage = socialSource
+    ? (await getImage({ src: socialSource, width: 1200, format: "jpg" })).src
+    : undefined;
 ---
 
 <Layout
     title={`${data.title} | Victor Alvarado`}
     description={data.description}
-    image={data.ogImage || data.coverImage || undefined}
+    image={socialImage}
     type="article"
     publishedTime={data.publishDate}
     modifiedTime={data.updatedDate}

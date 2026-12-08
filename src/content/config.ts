@@ -23,7 +23,7 @@ const metricSchema = z.object({
 
   const projectCaseStudyCollection = defineCollection({
     type: "content",
-    schema: z.object({
+    schema: ({ image }) => z.object({
       // Core identity
       title: z.string().min(1),
       
@@ -79,9 +79,10 @@ const metricSchema = z.object({
       journey: z.array(journeyStepSchema).default([]),
   
       // Media / SEO
-      coverImage: z.string().optional(), // local path in /public
-      gallery: z.array(z.string()).default([]),
-      ogImage: z.string().optional(),
+      // Paths relative to the .md file, e.g. "../../assets/images/projects/x/cover.png"
+      coverImage: image().optional(),
+      gallery: z.array(image()).default([]),
+      ogImage: image().optional(),
       canonical: z.string().url().optional(),
   
       // Meta

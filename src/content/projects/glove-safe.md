@@ -66,9 +66,9 @@ outcomesSummary:
   - "25 B2B team-order leads captured through a lightweight form — no bespoke B2B checkout needed in v1."
   - "Shopify remained the system of record for products, inventory, and checkout; Next.js owned UX, SEO, and speed."
 
-coverImage: "/assets/images/projects/glove-safe/cover.png"
+coverImage: "../../assets/images/projects/glove-safe/cover.png"
 gallery: []
-ogImage: "/assets/images/projects/glove-safe/cover.png"
+ogImage: "../../assets/images/projects/glove-safe/cover.png"
 canonical: "https://www.glove-safe.com/"
 
 locale: "en"
@@ -85,7 +85,7 @@ A modular product story—core strap, interchangeable patches, and bundles—nee
 
 I planned and built the experience around **Shopify (backend)** and a **Next.js** storefront, using patterns from the **Vercel `nextjs-commerce`** template as a foundation—then layering custom flows for bundles, upsells, and team orders.
 
-![GloveSafe storefront — home and hero](/assets/images/projects/glove-safe/cover.png)
+![GloveSafe storefront — home and hero](../../assets/images/projects/glove-safe/cover.png)
 
 <a href="https://www.glove-safe.com/" target="_blank" rel="noopener noreferrer">View live store →</a>
 

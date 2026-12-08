@@ -84,13 +84,13 @@ journey:
     date: "Dec 2026"
     detail: "Shipped a native SwiftUI version, my first app on the App Store, eleven years after the original Android release."
 
-coverImage: "/assets/images/projects/simplypaper/website.webp"
+coverImage: "../../assets/images/projects/simplypaper/website.webp"
 gallery:
-  - "/assets/images/projects/simplypaper/android-home.webp"
-  - "/assets/images/projects/simplypaper/android-actions.webp"
-  - "/assets/images/projects/simplypaper/ios-home.webp"
-  - "/assets/images/projects/simplypaper/ios-fullscreen.webp"
-ogImage: "/assets/images/projects/simplypaper/website.webp"
+  - "../../assets/images/projects/simplypaper/android-home.webp"
+  - "../../assets/images/projects/simplypaper/android-actions.webp"
+  - "../../assets/images/projects/simplypaper/ios-home.webp"
+  - "../../assets/images/projects/simplypaper/ios-fullscreen.webp"
+ogImage: "../../assets/images/projects/simplypaper/website.webp"
 
 locale: "en"
 readingTime: "6 min"
@@ -102,7 +102,7 @@ Simply Paper is the first app I ever released. I built it in 2015, while studyin
 
 In 2026, I rebuilt it from scratch for modern Android and shipped it on iPhone for the first time. It's rare to get such a clear before-and-after of your own work: the original shows the developer I was in 2015, and the rebuild shows the engineer I am now.
 
-![The Simply Paper website, 2026](/assets/images/projects/simplypaper/website.webp)
+![The Simply Paper website, 2026](../../assets/images/projects/simplypaper/website.webp)
 
 ## 2015: design meets code
 
@@ -171,22 +171,30 @@ Simply Paper has always been a visual project, so modernizing the code wasn't en
 
 <div class="article-two-up" role="group" aria-label="Home screen before and after">
 <figure>
-<img src="/assets/images/projects/simplypaper/2015-home.webp" alt="Simply Paper 2015 home screen on Android" loading="lazy" decoding="async" />
+
+![Simply Paper 2015 home screen on Android](../../assets/images/projects/simplypaper/2015-home.webp)
+
 <figcaption>Home, 2015.</figcaption>
 </figure>
 <figure>
-<img src="/assets/images/projects/simplypaper/android-home.webp" alt="Simply Paper 2026 home screen on Android with category chips and a rounded wallpaper grid" loading="lazy" decoding="async" />
+
+![Simply Paper 2026 home screen on Android with category chips and a rounded wallpaper grid](../../assets/images/projects/simplypaper/android-home.webp)
+
 <figcaption>Home, 2026: category chips and a rounded grid.</figcaption>
 </figure>
 </div>
 
 <div class="article-two-up" role="group" aria-label="Wallpaper actions before and after">
 <figure>
-<img src="/assets/images/projects/simplypaper/2015-detail.webp" alt="Simply Paper 2015 full-screen wallpaper with a floating menu button" loading="lazy" decoding="async" />
+
+![Simply Paper 2015 full-screen wallpaper with a floating menu button](../../assets/images/projects/simplypaper/2015-detail.webp)
+
 <figcaption>Full screen, 2015: a floating menu button.</figcaption>
 </figure>
 <figure>
-<img src="/assets/images/projects/simplypaper/android-actions.webp" alt="Simply Paper 2026 full-screen wallpaper on Android with Set wallpaper, Download and Share actions" loading="lazy" decoding="async" />
+
+![Simply Paper 2026 full-screen wallpaper on Android with Set wallpaper, Download and Share actions](../../assets/images/projects/simplypaper/android-actions.webp)
+
 <figcaption>Full screen, 2026: the same actions in a Material 3 Expressive menu.</figcaption>
 </figure>
 </div>
@@ -195,11 +203,15 @@ The rebuild also added screens the original never had: browsable collections, an
 
 <div class="article-two-up" role="group" aria-label="New Android screens">
 <figure>
-<img src="/assets/images/projects/simplypaper/android-collections.webp" alt="Simply Paper 2026 Collections screen on Android with Animals and Flags collections" loading="lazy" decoding="async" />
+
+![Simply Paper 2026 Collections screen on Android with Animals and Flags collections](../../assets/images/projects/simplypaper/android-collections.webp)
+
 <figcaption>Collections, new in 2026.</figcaption>
 </figure>
 <figure>
-<img src="/assets/images/projects/simplypaper/android-settings.webp" alt="Simply Paper 2026 Settings screen on Android with theme and grid column options" loading="lazy" decoding="async" />
+
+![Simply Paper 2026 Settings screen on Android with theme and grid column options](../../assets/images/projects/simplypaper/android-settings.webp)
+
 <figcaption>Settings: light or dark theme, and 2 or more grid columns.</figcaption>
 </figure>
 </div>
@@ -210,11 +222,15 @@ I never built an iOS version in 2015. At first I didn't own a MacBook, and later
 
 <div class="article-two-up" role="group" aria-label="iPhone home and full-screen view">
 <figure>
-<img src="/assets/images/projects/simplypaper/ios-home.webp" alt="Simply Paper iPhone home screen with collection filters and a Liquid Glass tab bar" loading="lazy" decoding="async" />
+
+![Simply Paper iPhone home screen with collection filters and a Liquid Glass tab bar](../../assets/images/projects/simplypaper/ios-home.webp)
+
 <figcaption>Home on iPhone, with a Liquid Glass tab bar.</figcaption>
 </figure>
 <figure>
-<img src="/assets/images/projects/simplypaper/ios-fullscreen.webp" alt="Simply Paper iPhone full-screen wallpaper with Liquid Glass share, favorite, download and info buttons" loading="lazy" decoding="async" />
+
+![Simply Paper iPhone full-screen wallpaper with Liquid Glass share, favorite, download and info buttons](../../assets/images/projects/simplypaper/ios-fullscreen.webp)
+
 <figcaption>Full screen: share, favorite, download and info.</figcaption>
 </figure>
 </div>
@@ -225,11 +241,15 @@ Like the Android rebuild, it has collections. It also adds favorites, with no ac
 
 <div class="article-two-up" role="group" aria-label="iPhone app screens">
 <figure>
-<img src="/assets/images/projects/simplypaper/ios-collections.webp" alt="Simply Paper iPhone Collections screen with Holidays, Animals, Flags and Floral" loading="lazy" decoding="async" />
+
+![Simply Paper iPhone Collections screen with Holidays, Animals, Flags and Floral](../../assets/images/projects/simplypaper/ios-collections.webp)
+
 <figcaption>Collections on iPhone.</figcaption>
 </figure>
 <figure>
-<img src="/assets/images/projects/simplypaper/ios-favorites.webp" alt="Simply Paper iPhone Favorites screen with four saved wallpapers" loading="lazy" decoding="async" />
+
+![Simply Paper iPhone Favorites screen with four saved wallpapers](../../assets/images/projects/simplypaper/ios-favorites.webp)
+
 <figcaption>Favorites, stored only on the device.</figcaption>
 </figure>
 </div>
