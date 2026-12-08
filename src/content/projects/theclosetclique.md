@@ -88,7 +88,7 @@ coverImage: "/assets/images/projects/theclosetclique/website.webp"
 gallery:
   - "/assets/images/projects/theclosetclique/admin-dashboard.webp"
   - "/assets/images/projects/theclosetclique/admin-declines.webp"
-  - "/assets/images/projects/theclosetclique/app-home.webp"
+  - "/assets/images/projects/theclosetclique/app-home-clique.webp"
   - "/assets/images/projects/theclosetclique/app-shop.webp"
 ogImage: "/assets/images/projects/theclosetclique/website.webp"
 canonical: "https://theclosetclique.com/"
@@ -135,6 +135,7 @@ The website was assigned entirely to me, from design to deployment.
 The site launched in **August 2025**, and I kept refining it with Mia until October. It's where students join the waitlist for their school and find the App Store link: **316 students** are on the waitlist today.
 
 ## The admin dashboard
+*Revenue figures and student details in these screenshots are blurred to protect the client's data and users' privacy.*
 
 ### Architecture
 
@@ -150,6 +151,8 @@ The dashboard runs the marketplace: schools and Cliques, users, products, rental
 
 ![Admin dashboard: Clique list](/assets/images/projects/theclosetclique/admin-cliques.webp)
 
+![Admin dashboard: rentals across Cliques, with student details blurred](/assets/images/projects/theclosetclique/admin-rentals.webp)
+
 ### Analytics: the hardest problem
 
 My biggest challenge was building analytics that Mia could **understand at a glance** and use to make decisions. The hard part wasn't the charts themselves. It was the amount of data and all the conditions to handle: what to count, how to group it, which comparisons matter, and how to show it without overwhelming her.
@@ -161,11 +164,11 @@ I solved it by working closely with Mia: sharing progress and previews, and fold
 - **Why do rentals get cancelled?** Decline rate, cancellations by owner, fees at risk, how often a reason is captured, declines over time, and a request funnel, with filters by Clique, school and date range.
 - **What needs attention?** Failed payments, waitlist entries and recovery requests waiting on an admin.
 
-![Admin dashboard overview with sales and revenue analytics](/assets/images/projects/theclosetclique/admin-dashboard.webp)
+![Admin dashboard overview with sales and revenue analytics, figures blurred](/assets/images/projects/theclosetclique/admin-dashboard.webp)
 
-![Rental decline analytics](/assets/images/projects/theclosetclique/admin-declines.webp)
+![Rental decline analytics, figures blurred](/assets/images/projects/theclosetclique/admin-declines.webp)
 
-![All-time revenue summary and funnels](/assets/images/projects/theclosetclique/admin-revenue.webp)
+![All-time revenue summary and funnels, figures blurred](/assets/images/projects/theclosetclique/admin-revenue.webp)
 
 ## The iOS app
 
@@ -177,8 +180,8 @@ Payments run through **Stripe Connect**, so students pay each other directly in 
 
 <div class="article-two-up" role="group" aria-label="The Closet Clique iOS app screenshots">
 <figure>
-<img src="/assets/images/projects/theclosetclique/app-home.webp" alt="The Closet Clique iOS app home screen with favorites and new items in your Clique" loading="lazy" decoding="async" />
-<figcaption>Home: favorites and what's new in your Clique.</figcaption>
+<img src="/assets/images/projects/theclosetclique/app-home-clique.webp" alt="The Closet Clique iOS app home screen with the student's Cliques, people they follow and favorites" loading="lazy" decoding="async" />
+<figcaption>Home: your Cliques, people you follow and favorites.</figcaption>
 </figure>
 <figure>
 <img src="/assets/images/projects/theclosetclique/app-shop.webp" alt="The Closet Clique iOS app shop screen with categories and items to rent" loading="lazy" decoding="async" />
