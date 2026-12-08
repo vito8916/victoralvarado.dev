@@ -1,71 +1,80 @@
 ---
 title: "BPFairValue"
-description: "Web platform for options traders—proprietary fair value pricing, premarket levels of interest (LOI), a fair-value screener, market insights, and subscription onboarding for a beta launch."
-excerpt: "BPFairValue turns fair value signals into a product: marketing site, authenticated tool surfaces, and pricing tuned for an active-trader audience."
-outcome: "2,000+ paying subscribers, with about 60% of landing-page visitors starting signup."
+description: "Subscription platform for options traders: fair value prices, premarket levels of interest, a screener and market insights. I designed and built it end to end, from brief to launch in four months."
+excerpt: "A subscription platform for options traders, taken from a client brief to a paid launch in four months. I designed and built the whole product."
+outcome: "Brief to paid launch in four months, then grew to 600 subscribers."
 publishDate: 2026-04-19
-updatedDate: 2026-04-19
-status: "live"
+updatedDate: 2026-12-08
+status: "on-hold"
 featured: true
 featuredOrder: 3
 draft: false
 
 client: "BPFairValue"
-company: "BPFairValue"
+company: "NSPROS"
 industry: "Fintech / Options trading"
-engagementType: "contract"
-timeline: "2024 – Present"
-myRole: "Full-stack engineer"
+engagementType: "full-time"
+timeline: "Feb 2025 – On hold"
+myRole: "Senior Software Engineer"
 responsibilities:
-  - "Built the web app, product UI and integrations."
-  - "Built the marketing and go-to-market pages."
+  - "Designed and built the whole product: marketing site, trading tools, accounts and subscriptions."
+  - "Turned the product owner's trading methodology into screens traders can scan in seconds."
+  - "Chose Stripe's hosted checkout over a custom payment form, and defended the decision."
 team:
-  - "Client: trading methodology, product direction, and compliance-facing copy"
-  - "Engineering: frontend, application architecture, and subscription flows"
+  - "Alec: product owner and trading methodology"
+  - "Victor Alvarado: design and engineering"
+  - "Juan: CEO of NSPROS"
 
 stack:
   - "Next.js"
-  - "React"
   - "TypeScript"
   - "Tailwind CSS"
-  - "Stripe"
-  - "Vercel"
+  - "SWR"
+  - "Supabase"
+  - "Stripe Checkout"
+  - "AWS Amplify"
 platforms:
   - "Web"
 
 links:
   live: "https://bpfairvalue.com/"
-additionalLinks:
-  - label: "BPFairValue"
-    url: "https://bpfairvalue.com/"
 
 tags:
-  - "Fintech"
   - "SaaS"
-  - "Options"
-  - "Trading tools"
-  - "B2C"
+  - "Fintech"
+  - "Subscriptions"
+  - "Real-time data"
+  - "Client work"
 categories:
   - "Case Study"
 
 metrics:
-  - label: "Active subscribers"
-    value: "2,000+"
-    note: "Paying subscribers on the platform."
-  - label: "Visitor → signup"
-    value: "~60%"
-    note: "Roughly 6 in 10 landing-page visitors convert to the signup flow."
+  - label: "Brief to paid launch"
+    value: "4 months"
+  - label: "Subscribers"
+    value: "600"
+  - label: "Visitors who sign up"
+    value: "~30%"
   - label: "Lighthouse (landing)"
     value: "100 / 100 / 100 / 93"
-    note: "Performance, Best Practices, and SEO at 100; Accessibility at 93."
-  - label: "Fair value refresh"
-    value: "1s default"
-    note: "Auto-updates every second, user-selectable 10s / 20s / 30s intervals to control load."
-outcomesSummary:
-  - "Grew the platform to 2,000+ active subscribers with a marketing site converting ~60% of visitors into signups."
-  - "Shipped a real-time fair value engine that refreshes every second, with 10s / 20s / 30s user-selectable intervals to balance freshness and load."
-  - "Scored 100 / 100 / 100 on Lighthouse Performance, Best Practices, and SEO (93 Accessibility) on the marketing site."
-  - "Unified marketing and application surfaces — Fair Value, premarket LOI, Screener, Insights, and Blog — under a single, trader-first visual system."
+    note: "Performance, Best Practices and SEO at 100; Accessibility at 93."
+
+journey:
+  - stage: "Brief"
+    date: "Feb 2025"
+    detail: "Juan, CEO of NSPROS, brought the project to our team. Alec, the product owner, had the trading methodology and wanted to turn it into a product for options traders."
+  - stage: "Shaping the product"
+    date: "Feb – Apr 2025"
+    detail: "Worked with Alec to understand what traders needed, how the calculations worked and how to handle options and fair values. Then I designed and built the product."
+  - stage: "Beta"
+    date: "May 7, 2025"
+    detail: "Opened the beta with the fair value tool, premarket levels of interest, the screener and subscriptions through Stripe."
+  - stage: "Launch"
+    date: "Jun 7, 2025"
+    detail: "Public launch with paid plans. The platform grew to 600 subscribers, and about 30% of visitors signed up."
+  - stage: "On hold"
+    date: "Now"
+    detail: "The project is paused while the business restructures."
 
 coverImage: "../../assets/images/projects/bpfv/landing-page.png"
 gallery:
@@ -76,118 +85,120 @@ gallery:
 ogImage: "../../assets/images/projects/bpfv/landing-page.png"
 canonical: "https://bpfairvalue.com/"
 
+confidentiality: "How the fair value model works is the client's and is left out."
 locale: "en"
-readingTime: "6 min"
+readingTime: "5 min"
 ---
 
-# Fair value for options, packaged as a modern trading product.
+# Fair value for options, built into a product traders pay for.
 
-[**BPFairValue**](https://bpfairvalue.com/) is a **subscription platform for active options traders**. It centers on a **proprietary fair value model** for options prices, plus **premarket Levels of Interest (LOI)** to highlight support and resistance context, a **screener** that highlights dislocations versus fair value, and **market insights** and **blog** content for ongoing education.
+[**BPFairValue**](https://bpfairvalue.com/) is a **subscription platform for options traders**. It shows what an option should be worth according to a **proprietary fair value model**, so traders can spot contracts priced too high or too low. Around that core it adds **premarket levels of interest**, a **screener** for mispriced contracts and **market insights**.
 
-I focused on turning that methodology into a **credible, fast web product**: marketing narrative, **tooling UI**, and **monetization** paths that match how traders evaluate software.
+I built it as a **Senior Software Engineer at NSPROS**, and I was the only engineer. I **designed and built the whole product**: the marketing site, the trading tools, accounts and subscriptions. It went from brief to a paid launch in **four months** and grew to **600 subscribers**.
 
-![BPFairValue — marketing experience](../../assets/images/projects/bpfv/landing-page.png)
+![The BPFairValue landing page](../../assets/images/projects/bpfv/landing-page.png)
 
-<a href="https://bpfairvalue.com/" target="_blank" rel="noopener noreferrer">View live →</a>
+## How it started
 
-## Problem
+In **February 2025**, Juan, the CEO of NSPROS, brought the project to our team. **Alec**, the product owner, had the trading methodology: the formulas and the logic behind the fair value of an option. What he needed was a product people would pay for.
 
-Retail options traders are flooded with charts and opinions but short on **repeatable frameworks** for “what should this contract be worth?” and **where liquidity and interest cluster** before the open.
+The team was just the two of us. Alec knew the trading side, and I owned the product, design and engineering. Before I designed a single screen, we worked through what traders needed, how the calculations worked, and how to handle options and fair values correctly. I had to understand the domain well enough to make good product decisions on my own.
 
-A product in this space has to:
+*How the model works is the client's, so it's left out of this case study.*
 
-- Explain **fair value** without hand-waving—**institutional-grade** language, **accessible** UX.
-- Make **premarket LOI** and **screeners** feel **actionable**, not like a spreadsheet dump.
-- Earn **trust quickly**: performance claims, demo content, and a **professional** visual system.
-- Support **subscriptions** (e.g. **beta pricing** and tiered access) without friction.
+## The problem
 
-## Goals
+Options traders have plenty of charts and opinions, but few repeatable answers to a simple question: **what should this contract be worth right now?** A product that answers it has to:
 
-- Communicate the **value loop**: fair value → dislocation → trade idea → risk-aware execution mindset.
-- Ship **dedicated surfaces** for **Fair Value**, **premarket LOI**, **Screener**, and **insights**, consistent with the public positioning on [bpfairvalue.com](https://bpfairvalue.com/).
-- Present **metrics and social proof** (e.g. highlighted performance stats) in a layout that feels **data-forward** but still **marketing-safe**.
-- Provide **demo** and **educational** content so prospects understand the workflow before subscribing.
+- Show fair values that are **fresh**. A price from a few minutes ago is useless during market hours.
+- Make dense data **easy to scan**, so a trader can find what matters in seconds instead of reading a spreadsheet.
+- **Earn trust quickly**, because people are paying for numbers they'll trade on.
+- Let people **subscribe without friction**.
 
-## Solution
+## What I built
 
-### Product narrative
+- **Marketing site** that explains the product, shows performance stats and leads to pricing. About **30% of visitors sign up**.
+- **Fair value tool:** pick a symbol and see its option chain with the fair value next to the market price.
+- **Premarket levels of interest:** support and resistance levels to plan around before the market opens.
+- **Screener:** a list of contracts where the market price is far from the fair value.
+- **Analysis tools and market insights,** plus a blog for education.
+- **Accounts and subscriptions** with Supabase Auth and Stripe.
 
-The site leads with a clear promise: **fair value prices for options** and the chance to **spot dislocations**. Supporting sections spell out **why** each module exists—**Fair Value Tool**, **Premarket “Beast” numbers / LOI**, **Screener**, **Market Insights**, and **Blog**—so visitors map features to their own process.
-
-### Tooling UX
-
-The in-app experience prioritizes **scanning and comparison**: traders need to move from **symbol → fair value context → list of candidates** without losing orientation. Screenshots below show representative **dashboard and tool** layouts shipped for the product.
-
-<div class="article-two-up" role="group" aria-label="BPFairValue Fair Value and Screener tools">
+<div class="article-two-up" role="group" aria-label="BPFairValue tools">
 <figure>
 
-![BPFairValue — Fair Value tool interface](../../assets/images/projects/bpfv/fair-value-tool.png)
+![BPFairValue fair value tool with an option chain](../../assets/images/projects/bpfv/fair-value-tool.png)
 
+<figcaption>Fair value tool: the option chain with fair values next to market prices.</figcaption>
 </figure>
 <figure>
 
-![BPFairValue — Screener tool interface](../../assets/images/projects/bpfv/screener-tool.png)
+![BPFairValue stock screener](../../assets/images/projects/bpfv/screener-tool.png)
 
+<figcaption>Screener: contracts priced furthest from their fair value.</figcaption>
 </figure>
 </div>
 
-<div class="article-two-up" role="group" aria-label="BPFairValue additional tool views">
+<div class="article-two-up" role="group" aria-label="More BPFairValue tools">
 <figure>
 
-![BPFairValue — supplementary analysis tool](../../assets/images/projects/bpfv/atr-tool.png)
+![BPFairValue average true range chart](../../assets/images/projects/bpfv/atr-tool.png)
 
+<figcaption>Analysis tools, like average true range.</figcaption>
 </figure>
 <figure>
 
-![BPFairValue — tools overview](../../assets/images/projects/bpfv/tools.png)
+![BPFairValue tools overview](../../assets/images/projects/bpfv/tools.png)
 
+<figcaption>Every tool in one place.</figcaption>
 </figure>
 </div>
 
-### Go-to-market
+## The hardest problem: data that stays live
 
-Public **pricing** reflects a **beta-style offer** (promotional monthly rate with a path back to standard pricing), aligning acquisition with **early-adopter** expectations. **Sign in / Join** flows connect interest on the marketing layer to **ongoing access** in the product.
+The fair values come from a separate service: an external API that runs the model. The web app's job is to show those values **as they change**, refreshing every second during market hours.
 
-## Tech highlights
+The problem was that **Next.js caches requests and data by default**. That's great for most pages, but for live prices it meant traders could be looking at stale fair values without knowing it.
 
-- **Next.js** and **React** for a fast, SEO-aware marketing and application shell.
-- **TypeScript** end-to-end for safer iteration on financial UI and data shapes.
-- **Tailwind CSS** for a consistent design system across landing and dashboard surfaces.
-- **Stripe** for **subscription** billing and plan changes.
-- **Vercel** (or equivalent) for **deployment** and **edge-friendly** delivery of static and dynamic routes.
+I moved the live data to the client with **SWR**. It fetches fresh values on an interval, while the rest of the site keeps Next.js caching for speed. Traders can choose how often values refresh: **every 1, 10, 20 or 30 seconds**. One second is the default, and a slower interval helps on weak connections.
 
-Exact service boundaries (auth provider, data APIs, market data vendors) are intentionally summarized.
+## The decision I had to defend: Stripe's hosted checkout
 
-## Challenges
+For payments, I chose **Stripe's hosted checkout**. The partners questioned it heavily: they wanted a custom, branded payment form.
 
-### 1. Real-time options data pipeline
+I argued that hosted checkout was the **fastest, easiest and most secure** option, and the industry standard. Stripe handles card security, compliance and payment methods. A custom form would have taken longer to build and made us responsible for much more.
 
-The core engineering challenge was sustaining a **real-time fair value pipeline** across three pressure points at once:
+A few days later, another platform we manage proved the point. It used Paid Memberships Pro on WordPress with a custom checkout, and an update **forced it to switch to Stripe's hosted checkout**. That was when the partners understood the decision and agreed it was the right one.
 
-- **Market-data latency and freshness.** Fair value is only useful if it reflects the current book. The pipeline had to refresh prices **every second** during market hours without hammering upstream providers or blowing past rate limits — solved with a **server-side polling and caching layer** that fans out a single upstream update to all connected clients, plus a **user-selectable refresh interval** (1s / 10s / 20s / 30s) so traders can trade freshness for bandwidth on slower connections.
-- **Scaling the fair value compute.** The proprietary model has to run across **thousands of contracts** fast enough to feel live. Work went into shaping the compute path so the screener, fair value tool, and LOI surface share the same hot dataset instead of each re-deriving values — cutting redundant work and keeping the UI responsive.
-- **Premarket LOI timing window.** Levels of Interest are **most valuable in the narrow window before the open**. Missing that window makes the feature useless for the day, so the LOI job had to be scheduled, monitored, and fail-loud — with **fallback handling** if upstream data was late or incomplete.
+## Tech stack
 
-### 2. Density vs. clarity
+| Layer | Choices |
+|-------|---------|
+| Web app and marketing site | **Next.js**, **TypeScript**, **Tailwind CSS** |
+| Live data | **SWR**, from an external fair value API |
+| Database and auth | **Supabase** |
+| Payments | **Stripe** hosted checkout and subscriptions |
+| Hosting | **AWS Amplify** |
 
-Options analytics UIs can overwhelm. The work balanced **tables, highlights, and hierarchy** so a trader can answer "so what?" in seconds — consistent row density, prominent dislocation cues, and tool-to-tool navigation that never loses the active symbol.
+## Team
 
-### 3. Claims and compliance tone
+- **Alec**: product owner. Brought the trading methodology and shaped the product with me.
+- **Victor Alvarado**: design and engineering, end to end.
+- **Juan**: CEO of NSPROS. Brought the project.
 
-Performance callouts and methodology copy need to stay **clear** without over-promising. Engineering supported **repeatable content patterns** (structured components for stat blocks, disclaimers, and methodology copy) that make legal review fast and consistent.
+## Results
 
-### 4. Beta to steady-state pricing
+- **Brief to beta in three months** (May 7, 2025) and to a **paid launch in four** (June 7, 2025).
+- **600 subscribers** in total.
+- **About 30% of visitors sign up.**
+- **Lighthouse 100** for performance, best practices and SEO on the landing page, and 93 for accessibility.
 
-The product had to support **promotional beta messaging** and a clean **upgrade path** as tiers mature, without rebuilding the pricing page or disrupting existing subscribers in Stripe.
+## Where it is now
 
-## Outcomes
+The project is **on hold** while the business restructures.
 
-- **2,000+ active subscribers** on the platform.
-- **~60% visitor-to-signup conversion** on the marketing site — roughly 6 in 10 visitors enter the signup flow.
-- **Lighthouse: 100 / 100 / 100** on Performance, Best Practices, and SEO, and **93** on Accessibility for the landing experience.
-- **Sub-second fair value refresh** by default, with user-selectable **10s / 20s / 30s** intervals for lighter loads.
-- A **unified brand and product** presentation from hero through dashboard and pricing, with **modular tool positioning** (Fair Value, LOI, Screener, Insights) that scales as new datasets ship.
+## What I learned
 
-## Final takeaway
+Building for a domain I didn't know taught me to learn the problem before designing anything. The weeks with Alec on formulas and options made every later decision faster.
 
-BPFairValue is a strong example of **quant ideas made usable**: the differentiator is the **model**, but the delivery is **product craft**—landing story, **disciplined** dashboard UX, and **commercial** structure that meets traders where they already work.
+It also taught me to defend a technical decision with reasons, not preferences. Hosted checkout wasn't the exciting choice, but it was the right one, and it took an outside event for everyone to see it.

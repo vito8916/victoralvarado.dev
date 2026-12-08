@@ -33,7 +33,7 @@ const metricSchema = z.object({
       // Dates and visibility
       publishDate: z.coerce.date(),
       updatedDate: z.coerce.date().optional(),
-      status: z.enum(["live", "beta", "pre-launch", "in-progress", "archived"]),
+      status: z.enum(["live", "beta", "pre-launch", "in-progress", "on-hold", "archived"]),
       featured: z.boolean().default(false),
       featuredOrder: z.number().optional(), // position on the homepage, lowest first
       draft: z.boolean().default(false),

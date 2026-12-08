@@ -7,6 +7,7 @@ export const statusLabels: Record<Project["data"]["status"], string> = {
     beta: "Beta",
     "pre-launch": "Pre-launch",
     "in-progress": "In progress",
+    "on-hold": "On hold",
     archived: "Archived",
 };
 
