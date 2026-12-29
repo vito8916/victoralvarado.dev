@@ -1,6 +1,6 @@
 ---
 title: "Chambitas"
-description: "Home-services marketplace for Honduras: verified tradespeople, clear prices, arrival codes and card payment captured only when the job is done. Mobile app, admin dashboard and website, built as CTO."
+description: "Home-services marketplace for Honduras: verified tradespeople, clear prices, arrival codes and card payment captured only when the job is done. Mobile app, admin dashboard and website, built as co-founder."
 excerpt: "A home-services marketplace for Honduras, taken from a friend's concept to a mobile app in store review, an admin dashboard and a live waitlist site in four months."
 outcome: "Concept to a live waitlist site in four months. 150 people signed up, and the iOS and Android apps are in store review."
 publishDate: 2026-12-07
@@ -13,12 +13,12 @@ company: "Colmena Technology"
 industry: "Home services / Marketplace"
 engagementType: "personal"
 timeline: "Jun 2026 – Present"
-myRole: "Product engineer and CTO"
+myRole: "Co-Founder & Product Engineer"
 responsibilities:
   - "Turned the original concept into the MVP and reworked the business model."
   - "Built the iOS and Android app, the admin dashboard and the website."
 team:
-  - "Victor Alvarado: product engineer and CTO"
+  - "Victor Alvarado: co-founder and product engineer"
   - "Eduardo: business administration, original concept"
   - "Juan: product manager"
   - "Joseph: junior developer"
@@ -96,7 +96,7 @@ locale: "en"
 
 [**Chambitas**](https://chambitashn.com/) is a home-services marketplace for **Tegucigalpa and Comayagüela, Honduras**. Customers book electricians, plumbers, cleaners, painters, gardeners and tutors from their phone. The tradespeople, called *chamberos*, are ID-verified, set their own prices, and get paid through the app.
 
-I'm the product engineer behind Chambitas and the CTO of **Colmena Technology**, the Honduran company that owns it. My friend Eduardo brought me the original concept in June 2026. I turned it into an MVP for the Honduran market, reworked the business model with the team, and built the three products: the mobile app, the admin dashboard and the website.
+I'm the product engineer behind Chambitas and a co-founder of **Colmena Technology**, the Honduran company that owns it. My friend Eduardo brought me the original concept in June 2026. I turned it into an MVP for the Honduran market, reworked the business model with the team, and built the three products: the mobile app, the admin dashboard and the website.
 
 The website launched on October 1, 2026, four months after the idea, and has 150 people on the waitlist. The iOS and Android apps are in store review.
 
@@ -232,7 +232,7 @@ Each service has its own set of questions and search aliases, so customers find 
 
 ## Team
 
-- **Victor Alvarado**: product engineer and CTO. Product, architecture, mobile app, admin dashboard and website.
+- **Victor Alvarado**: co-founder and product engineer. Product, architecture, mobile app, admin dashboard and website.
 - **Eduardo**: business administration and the original concept.
 - **Juan**: product manager. Proposed the tradesperson levels.
 - **Joseph**: junior developer.
